@@ -4,18 +4,79 @@ import time
 import re
 import os
 
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
 CONFIG = {
     'base_domain': 'https://movieboxwatch.com',
     'api_domain': 'https://h5-api.aoneroom.com',
-    'ranking_id': '5692654647815587592',
-    'category_name': 'Cinema',
     'jwt_token': '',
-    'output_file': os.path.join(os.path.dirname(os.path.abspath(__file__)), 'traanding.json'),
     'start_page': 1,
     'per_page': 20,
     'delay_ms': 800,
     'cooldown_every_pages': 10,
-    'cooldown_seconds': 8
+    'cooldown_seconds': 8,
+    'ranking_lists': [
+        {
+            'id': '5692654647815587592',
+            'category': 'Trending',
+            'output_file': os.path.join(BASE_DIR, 'trending.json')
+        },
+        {
+            'id': '3343007159239034280',
+            'category': 'TOP Movies',
+            'output_file': os.path.join(BASE_DIR, 'top_movies.json')
+        },
+        {
+            'id': '6144409817256968824',
+            'category': 'New Bengali',
+            'output_file': os.path.join(BASE_DIR, 'new_bengali.json')
+        },
+        {
+            'id': '3926022815467587728',
+            'category': 'Fantastic Adventure Journey',
+            'output_file': os.path.join(BASE_DIR, 'fantastic_adventure_journey.json')
+        },
+        {
+            'id': '4635476890789234888',
+            'category': 'One-Person Army Action',
+            'output_file': os.path.join(BASE_DIR, 'one_person_army_action.json')
+        },
+        {
+            'id': '7980544539113259704',
+            'category': 'Indian Comedy Movies',
+            'output_file': os.path.join(BASE_DIR, 'indian_comedy_movies.json')
+        },
+        {
+            'id': '79489258091955560',
+            'category': 'Adventure Unfolded',
+            'output_file': os.path.join(BASE_DIR, 'adventure_unfolded.json')
+        },
+        {
+            'id': '3599860175605233504',
+            'category': 'Indian Horror Movies',
+            'output_file': os.path.join(BASE_DIR, 'indian_horror_movies.json')
+        },
+        {
+            'id': '5944287463219888688',
+            'category': 'Horror Meets Humor',
+            'output_file': os.path.join(BASE_DIR, 'horror_meets_humor.json')
+        },
+        {
+            'id': '3131393992252948904',
+            'category': 'Thrills and Crimes',
+            'output_file': os.path.join(BASE_DIR, 'thrills_and_crimes.json')
+        },
+        {
+            'id': '896410179733012848',
+            'category': 'Super Hero',
+            'output_file': os.path.join(BASE_DIR, 'super_hero.json')
+        },
+        {
+            'id': '8001493900840125768',
+            'category': 'Sci-Fi Future',
+            'output_file': os.path.join(BASE_DIR, 'sci_fi_future.json')
+        }
+    ]
 }
 
 CONFIG['ranking_api'] = f"{CONFIG['api_domain']}/wefeed-h5api-bff/ranking-list/content"
@@ -39,7 +100,7 @@ def get_stealth_headers(token="", referer=""):
     return headers
 
 def fetch_initial_token_and_cookie():
-    url = f"{CONFIG['base_domain']}/ranking-list/yfPrzpXpwM6?id={CONFIG['ranking_id']}"
+    url = f"{CONFIG['base_domain']}/ranking-list/yfPrzpXpwM6?id=5692654647815587592"
     headers = get_stealth_headers()
     try:
         session.get(url, headers=headers, timeout=15, verify=False)
@@ -49,16 +110,16 @@ def fetch_initial_token_and_cookie():
         print(f"Error fetching initial token: {e}")
         return ""
 
-def request_ranking_api(page):
-    url = f"{CONFIG['ranking_api']}?id={CONFIG['ranking_id']}&page={page}&perPage={CONFIG['per_page']}"
-    referer = f"{CONFIG['base_domain']}/ranking-list/yfPrzpXpwM6?id={CONFIG['ranking_id']}"
+def request_ranking_api(ranking_id, page):
+    url = f"{CONFIG['ranking_api']}?id={ranking_id}&page={page}&perPage={CONFIG['per_page']}"
+    referer = f"{CONFIG['base_domain']}/ranking-list/yfPrzpXpwM6?id={ranking_id}"
     headers = get_stealth_headers(CONFIG['jwt_token'], referer)
     try:
         response = session.get(url, headers=headers, timeout=20, verify=False)
         if response.status_code == 200:
             return response.json()
         else:
-            print(f"[HTTP {response.status_code}] Failed to fetch page {page}")
+            print(f"[HTTP {response.status_code}] Failed to fetch page {page} for ID {ranking_id}")
     except Exception as e:
         print(f"Error requesting ranking API: {e}")
     return None
@@ -138,7 +199,7 @@ def extract_trailer_url(trailer_data):
         return trailer_data.get('url') or trailer_data.get('videoUrl') or ""
     return ""
 
-def format_to_desired_json(movie, stream_info, config):
+def format_to_desired_json(movie, stream_info, category_name):
     release_date = str(movie.get('releaseDate') or movie.get('year') or '')
     year_match = re.search(r'(\d{4})', release_date)
     year = year_match.group(1) if year_match else ''
@@ -170,7 +231,7 @@ def format_to_desired_json(movie, stream_info, config):
         "title": title_with_year,
         "director": director,
         "releaseDate": release_date,
-        "category": config.get('category_name', 'Unknown'),
+        "category": category_name,
         "genre": genres,
         "language": str(movie.get('language') or movie.get('corner') or 'Unknown'),
         "imdbRating": str(movie.get('imdbRatingValue') or movie.get('score') or movie.get('rating') or '0.0'),
@@ -189,8 +250,8 @@ def format_to_desired_json(movie, stream_info, config):
         "resolution": str(stream_info.get('quality', 'HD') if stream_info else 'HD'),
         "streamType": str(stream_info.get('streamType', 'm3u8') if stream_info else 'm3u8'),
         "headers": {
-            "referer": f"{config['base_domain']}/",
-            "origin": config['base_domain'],
+            "referer": f"{CONFIG['base_domain']}/",
+            "origin": CONFIG['base_domain'],
             "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
             "cookie": str(stream_info.get('signCookie', '') if stream_info else ''),
             "sec-ch-ua-platform": "Windows",
@@ -200,23 +261,23 @@ def format_to_desired_json(movie, stream_info, config):
         }
     }
 
-if __name__ == "__main__":
-    requests.packages.urllib3.disable_warnings()
+def scrape_ranking_list(item_config):
+    ranking_id = item_config['id']
+    category_name = item_config['category']
+    output_file = item_config['output_file']
 
-    auto_token = fetch_initial_token_and_cookie()
-    if auto_token:
-        CONFIG['jwt_token'] = auto_token
-        print("[SUCCESS] Automatically fetched latest JWT token!", flush=True)
-    else:
-        print("[WARNING] No initial JWT token found, continuing with session cookies.", flush=True)
+    print(f"\n====================================================")
+    print(f" Category: {category_name} | ID: {ranking_id}")
+    print(f" Output  : {os.path.basename(output_file)}")
+    print(f"====================================================", flush=True)
 
     all_movies = []
     movies_map = {}
     seen_in_this_run = set()
 
-    if os.path.exists(CONFIG['output_file']):
+    if os.path.exists(output_file):
         try:
-            with open(CONFIG['output_file'], 'r', encoding='utf-8') as f:
+            with open(output_file, 'r', encoding='utf-8') as f:
                 existing = json.load(f)
                 if isinstance(existing, list):
                     all_movies = existing
@@ -231,8 +292,8 @@ if __name__ == "__main__":
     pages_scraped_in_batch = 0
 
     while True:
-        print(f"\n[PAGE {page}] Fetching ranking list...", flush=True)
-        response = request_ranking_api(page)
+        print(f"\n[{category_name} - PAGE {page}] Fetching ranking list...", flush=True)
+        response = request_ranking_api(ranking_id, page)
 
         if not response:
             print("[STOP] API Connection issue.", flush=True)
@@ -301,21 +362,21 @@ if __name__ == "__main__":
                 all_movies[idx]['headers']['cookie'] = stream_info.get('signCookie', '')
                 print("[Success - Refreshed]", flush=True)
             else:
-                formatted = format_to_desired_json(movie, stream_info, CONFIG)
+                formatted = format_to_desired_json(movie, stream_info, category_name)
                 all_movies.append(formatted)
                 movies_map[str(mid)] = len(all_movies) - 1
                 print(f"[Success! {formatted['resolution']}]", flush=True)
 
         if processed_this_page == 0:
-            print("[Loop Detected] Server is returning duplicate pages. Ending scrape.", flush=True)
+            print("[Loop Detected] Server is returning duplicate pages. Ending scrape for this category.", flush=True)
             break
 
-        with open(CONFIG['output_file'], 'w', encoding='utf-8') as f:
+        with open(output_file, 'w', encoding='utf-8') as f:
             json.dump(all_movies, f, ensure_ascii=False, indent=4)
 
         has_more = raw_data.get('hasMore', True) if isinstance(raw_data, dict) else True
         if not has_more:
-            print("[FINISHED] Reached last page.", flush=True)
+            print(f"[FINISHED] Reached last page for {category_name}.", flush=True)
             break
 
         pages_scraped_in_batch += 1
@@ -327,5 +388,19 @@ if __name__ == "__main__":
 
         page += 1
 
-    print(f"\n[FINISHED] Total movies saved: {len(all_movies)}")
-    print(f"File location: {CONFIG['output_file']}")
+    print(f"[DONE] {category_name} -> Total movies saved: {len(all_movies)} ({output_file})", flush=True)
+
+if __name__ == "__main__":
+    requests.packages.urllib3.disable_warnings()
+
+    auto_token = fetch_initial_token_and_cookie()
+    if auto_token:
+        CONFIG['jwt_token'] = auto_token
+        print("[SUCCESS] Automatically fetched latest JWT token!", flush=True)
+    else:
+        print("[WARNING] No initial JWT token found, continuing with session cookies.", flush=True)
+
+    for item_config in CONFIG['ranking_lists']:
+        scrape_ranking_list(item_config)
+
+    print("\n[ALL COMPLETED] All ranking lists have been processed.")
