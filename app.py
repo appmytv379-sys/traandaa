@@ -75,6 +75,11 @@ CONFIG = {
             'id': '8001493900840125768',
             'category': 'Sci-Fi Future',
             'output_file': os.path.join(BASE_DIR, 'sci_fi_future.json')
+        },
+        {
+            'id': '8151385393116628944',
+            'category': 'Bollywood Love Stories',
+            'output_file': os.path.join(BASE_DIR, 'bollywood_love_stories.json')
         }
     ]
 }
