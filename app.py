@@ -21,66 +21,6 @@ CONFIG = {
             'id': '5692654647815587592',
             'category': 'Trending',
             'output_file': os.path.join(BASE_DIR, 'trending.json')
-        },
-        {
-            'id': '3343007159239034280',
-            'category': 'TOP Movies',
-            'output_file': os.path.join(BASE_DIR, 'top_movies.json')
-        },
-        {
-            'id': '6144409817256968824',
-            'category': 'New Bengali',
-            'output_file': os.path.join(BASE_DIR, 'new_bengali.json')
-        },
-        {
-            'id': '3926022815467587728',
-            'category': 'Fantastic Adventure Journey',
-            'output_file': os.path.join(BASE_DIR, 'fantastic_adventure_journey.json')
-        },
-        {
-            'id': '4635476890789234888',
-            'category': 'One-Person Army Action',
-            'output_file': os.path.join(BASE_DIR, 'one_person_army_action.json')
-        },
-        {
-            'id': '7980544539113259704',
-            'category': 'Indian Comedy Movies',
-            'output_file': os.path.join(BASE_DIR, 'indian_comedy_movies.json')
-        },
-        {
-            'id': '79489258091955560',
-            'category': 'Adventure Unfolded',
-            'output_file': os.path.join(BASE_DIR, 'adventure_unfolded.json')
-        },
-        {
-            'id': '3599860175605233504',
-            'category': 'Indian Horror Movies',
-            'output_file': os.path.join(BASE_DIR, 'indian_horror_movies.json')
-        },
-        {
-            'id': '5944287463219888688',
-            'category': 'Horror Meets Humor',
-            'output_file': os.path.join(BASE_DIR, 'horror_meets_humor.json')
-        },
-        {
-            'id': '3131393992252948904',
-            'category': 'Thrills and Crimes',
-            'output_file': os.path.join(BASE_DIR, 'thrills_and_crimes.json')
-        },
-        {
-            'id': '896410179733012848',
-            'category': 'Super Hero',
-            'output_file': os.path.join(BASE_DIR, 'super_hero.json')
-        },
-        {
-            'id': '8001493900840125768',
-            'category': 'Sci-Fi Future',
-            'output_file': os.path.join(BASE_DIR, 'sci_fi_future.json')
-        },
-        {
-            'id': '8151385393116628944',
-            'category': 'Bollywood Love Stories',
-            'output_file': os.path.join(BASE_DIR, 'bollywood_love_stories.json')
         }
     ]
 }
@@ -94,6 +34,16 @@ def clean_token(token):
     if not token:
         return ""
     return unquote(str(token)).strip('"').strip("'")
+
+def is_trailer_url(url, known_trailer=""):
+    if not url:
+        return True
+    lower_url = url.lower()
+    if "macdn.aoneroom.com/other/" in lower_url:
+        return True
+    if known_trailer and url.split('?')[0] == known_trailer.split('?')[0]:
+        return True
+    return False
 
 def get_stealth_headers(token="", referer=""):
     headers = {
@@ -135,7 +85,7 @@ def request_ranking_api(ranking_id, page):
         print(f"Error requesting ranking API: {e}")
     return None
 
-def fetch_movie_stream_exact(movie_id, title, se, ep, fallback_token, detail_path):
+def fetch_movie_stream_exact(movie_id, title, se, ep, fallback_token, detail_path, known_trailer=""):
     if not detail_path:
         detail_path = re.sub(r'[^A-Za-z0-9-]+', '-', title).strip('-').lower() or "detail"
 
@@ -197,32 +147,34 @@ def fetch_movie_stream_exact(movie_id, title, se, ep, fallback_token, detail_pat
         stream_type = 'm3u8'
         sign_cookie = ''
 
-        # Priority MP4 (Safe resolution parsing)
         if streams:
             mp4_list = {}
             for st in streams:
-                if st.get('url'):
-                    res_str = str(st.get('resolutions', '')).strip()
-                    res_num = int(res_str) if res_str.isdigit() else 0
-                    mp4_list[res_num] = st
+                st_url = st.get('url', '')
+                res_str = str(st.get('resolutions', '')).strip()
+                if not st_url or is_trailer_url(st_url, known_trailer):
+                    continue
+                if res_str.isdigit() and int(res_str) > 0:
+                    mp4_list[int(res_str)] = st
 
             if mp4_list:
                 best_res = sorted(mp4_list.keys(), reverse=True)[0]
                 best_mp4 = mp4_list[best_res]
-                quality = f"{best_res}P" if best_res > 0 else "HD"
+                quality = f"{best_res}P"
                 final_url = best_mp4['url']
                 stream_type = 'mp4'
                 sign_cookie = best_mp4.get('signCookie', '')
 
-        # Fallback DASH
-        if not final_url and dash and dash[0].get('url'):
-            quality = 'DASH'
-            final_url = dash[0]['url']
-            stream_type = 'dash'
-            sign_cookie = dash[0].get('signCookie', '')
+        if not final_url and dash:
+            dash_url = dash[0].get('url', '')
+            if dash_url and not is_trailer_url(dash_url, known_trailer):
+                quality = 'DASH'
+                final_url = dash_url
+                stream_type = 'dash'
+                sign_cookie = dash[0].get('signCookie', '')
 
         if not final_url:
-            print(f" [No playable URL | raw: {str(streams)[:100]}] ", end="", flush=True)
+            print(f" [No real movie stream - Only trailer/locked] ", end="", flush=True)
             return None
 
         return {
@@ -388,11 +340,12 @@ def scrape_ranking_list(item_config):
             if ep <= 0:
                 ep = 1 if type_val == '2' else 0
 
+            known_trailer = extract_trailer_url(movie.get('trailer') or movie.get('trailerUrl'))
             is_existing = str(mid) in movies_map
             action = "Refreshing" if is_existing else "Fetching"
             print(f"   * {title} [{action}]... ", end="", flush=True)
 
-            stream_info = fetch_movie_stream_exact(mid, title, se, ep, CONFIG['jwt_token'], detail_path)
+            stream_info = fetch_movie_stream_exact(mid, title, se, ep, CONFIG['jwt_token'], detail_path, known_trailer)
 
             if not stream_info or not stream_info.get('url'):
                 print("[No Link - Skipped]", flush=True)
