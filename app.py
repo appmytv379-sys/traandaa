@@ -3,6 +3,7 @@ import json
 import time
 import re
 import os
+from urllib.parse import unquote
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
@@ -85,9 +86,14 @@ CONFIG = {
 }
 
 CONFIG['ranking_api'] = f"{CONFIG['api_domain']}/wefeed-h5api-bff/ranking-list/content"
-CONFIG['play_api'] = f"{CONFIG['api_domain']}/wefeed-h5api-bff/subject/play"
+CONFIG['play_api'] = f"{CONFIG['base_domain']}/wefeed-h5api-bff/subject/play"
 
 session = requests.Session()
+
+def clean_token(token):
+    if not token:
+        return ""
+    return unquote(str(token)).strip('"').strip("'")
 
 def get_stealth_headers(token="", referer=""):
     headers = {
@@ -101,7 +107,7 @@ def get_stealth_headers(token="", referer=""):
         'sec-ch-ua-platform': '"Windows"'
     }
     if token:
-        headers['Authorization'] = f"Bearer {token}"
+        headers['Authorization'] = f"Bearer {clean_token(token)}"
     return headers
 
 def fetch_initial_token_and_cookie():
@@ -110,7 +116,7 @@ def fetch_initial_token_and_cookie():
     try:
         session.get(url, headers=headers, timeout=15, verify=False)
         token = session.cookies.get('mb_auth_token') or session.cookies.get('mb_token') or ""
-        return token
+        return clean_token(token)
     except Exception as e:
         print(f"Error fetching initial token: {e}")
         return ""
@@ -133,7 +139,7 @@ def fetch_movie_stream_exact(movie_id, title, se, ep, fallback_token, detail_pat
     if not detail_path:
         detail_path = re.sub(r'[^A-Za-z0-9-]+', '-', title).strip('-').lower() or "detail"
 
-    target_url = f"{CONFIG['base_domain']}/detail/{detail_path}"
+    target_url = f"{CONFIG['base_domain']}/movies/{detail_path}?id={movie_id}&type=/movie/detail&detailSe={se}&detailEp={ep}&lang=en"
     browser_headers = {
         'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8',
         'accept-language': 'en-US,en;q=0.9',
@@ -146,17 +152,44 @@ def fetch_movie_stream_exact(movie_id, title, se, ep, fallback_token, detail_pat
     except Exception:
         pass
 
-    token = session.cookies.get('mb_auth_token') or session.cookies.get('mb_token') or fallback_token
+    token = clean_token(session.cookies.get('mb_auth_token') or session.cookies.get('mb_token') or fallback_token)
     play_api_url = f"{CONFIG['play_api']}?subjectId={movie_id}&se={se}&ep={ep}&detailPath={detail_path}&streamSignType=1&supportCodecs%5Bh264%5D=1"
-    api_headers = get_stealth_headers(token, target_url)
+    
+    api_headers = {
+        'accept': 'application/json',
+        'accept-language': 'en-US,en;q=0.9',
+        'origin': CONFIG['base_domain'],
+        'referer': target_url,
+        'sec-fetch-dest': 'empty',
+        'sec-fetch-mode': 'cors',
+        'sec-fetch-site': 'same-origin',
+        'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36',
+        'x-client-info': '{"timezone":"Asia/Dhaka"}',
+        'x-fetc-url': 'h5sec',
+        'x-fetch-thief': 'everyday',
+        'x-no-high-risk-restrict': '1',
+        'x-request-lang': 'en',
+        'x-vip-restrict': '1'
+    }
+    if token:
+        api_headers['authorization'] = f"Bearer {token}"
 
     try:
         play_response = session.get(play_api_url, headers=api_headers, timeout=15, verify=False)
         if play_response.status_code != 200:
+            print(f" [HTTP {play_response.status_code}: {play_response.text[:100]}] ", end="", flush=True)
             return None
 
         data = play_response.json()
         if not isinstance(data.get('data'), dict):
+            print(f" [API Msg: {data.get('message')} | Code: {data.get('code')}] ", end="", flush=True)
+            return None
+
+        streams = data['data'].get('streams', [])
+        dash = data['data'].get('dash', [])
+
+        if not streams and not dash:
+            print(f" [Empty Streams | vipLocked: {data['data'].get('vipLocked')}] ", end="", flush=True)
             return None
 
         final_url = None
@@ -164,24 +197,32 @@ def fetch_movie_stream_exact(movie_id, title, se, ep, fallback_token, detail_pat
         stream_type = 'm3u8'
         sign_cookie = ''
 
-        streams = data['data'].get('streams')
+        # Priority MP4 (Safe resolution parsing)
         if streams:
-            mp4_list = {int(st.get('resolutions', 0)): st for st in streams if st.get('url')}
+            mp4_list = {}
+            for st in streams:
+                if st.get('url'):
+                    res_str = str(st.get('resolutions', '')).strip()
+                    res_num = int(res_str) if res_str.isdigit() else 0
+                    mp4_list[res_num] = st
+
             if mp4_list:
                 best_res = sorted(mp4_list.keys(), reverse=True)[0]
                 best_mp4 = mp4_list[best_res]
-                quality = f"{best_res}P"
+                quality = f"{best_res}P" if best_res > 0 else "HD"
                 final_url = best_mp4['url']
                 stream_type = 'mp4'
                 sign_cookie = best_mp4.get('signCookie', '')
 
-        elif data['data'].get('dash') and data['data']['dash'][0].get('url'):
+        # Fallback DASH
+        if not final_url and dash and dash[0].get('url'):
             quality = 'DASH'
-            final_url = data['data']['dash'][0]['url']
+            final_url = dash[0]['url']
             stream_type = 'dash'
-            sign_cookie = data['data']['dash'][0].get('signCookie', '')
+            sign_cookie = dash[0].get('signCookie', '')
 
         if not final_url:
+            print(f" [No playable URL | raw: {str(streams)[:100]}] ", end="", flush=True)
             return None
 
         return {
@@ -190,7 +231,8 @@ def fetch_movie_stream_exact(movie_id, title, se, ep, fallback_token, detail_pat
             'streamType': stream_type,
             'signCookie': sign_cookie
         }
-    except Exception:
+    except Exception as e:
+        print(f" [Exception: {e}] ", end="", flush=True)
         return None
 
 def extract_trailer_url(trailer_data):
