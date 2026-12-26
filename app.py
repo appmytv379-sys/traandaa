@@ -331,31 +331,45 @@ def fetch_movie_stream(movie_id, title, season, episode, detail_path,
             if isinstance(data.get("playConfig"), dict) else "unknown",
         )
 
-        # Only use MP4 streams that the API actually supplies and marks unlocked.
+        # Select any API-provided, non-empty and unlocked MP4 URL.
+        # Some API responses omit/rename the resolution field; that must not
+        # cause an otherwise valid playable URL to be discarded.
         available_mp4 = []
         if isinstance(streams, list):
             for item in streams:
                 if not isinstance(item, dict):
                     continue
-                resolution = str(item.get("resolutions") or "").strip()
+                resolution_value = (
+                    item.get("resolutions") or item.get("resolution")
+                    or item.get("quality") or ""
+                )
+                resolution = str(resolution_value).strip()
                 url = item.get("url") or ""
                 locked = bool(item.get("vipLocked", False))
+                format_name = str(item.get("format") or "MP4").upper()
                 log.info(
-                    "  MP4 candidate title=%s resolution=%s url_present=%s vipLocked=%s",
-                    title, resolution, bool(url), locked,
+                    "  Stream candidate title=%s format=%s resolution=%s "
+                    "url_present=%s vipLocked=%s fields=%s",
+                    title, format_name, resolution, bool(url), locked,
+                    ",".join(sorted(item.keys())),
                 )
                 if locked or not url or is_trailer_url(url, known_trailer):
                     continue
-                if resolution.isdigit():
-                    available_mp4.append((int(resolution), item))
+                if format_name != "MP4":
+                    continue
+                # Missing/non-numeric resolution is allowed; numeric entries
+                # are preferred when choosing among multiple available MP4s.
+                score_match = re.search(r"\d+", resolution)
+                score = int(score_match.group()) if score_match else 0
+                available_mp4.append((score, item, resolution))
 
         if available_mp4:
-            _, best = max(available_mp4, key=lambda pair: pair[0])
-            resolution = str(best.get("resolutions") or "unknown")
-            log.info("Selected available MP4 title=%s resolution=%s", title, resolution)
+            _, best, resolution = max(available_mp4, key=lambda pair: pair[0])
+            quality = f"{resolution}P" if resolution.isdigit() else "Unknown"
+            log.info("Selected available MP4 title=%s quality=%s", title, quality)
             return {
                 "url": best["url"],
-                "quality": f"{resolution}P",
+                "quality": quality,
                 "streamType": "mp4",
                 "signCookie": best.get("signCookie", ""),
             }
