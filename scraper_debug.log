@@ -323,3 +323,328 @@
 2026-12-26 23:11:05 | INFO | Ranking API page=4 HTTP=200 final_url=https://h5-api.aoneroom.com/wefeed-h5api-bff/ranking-list/content
 2026-12-26 23:11:05 | INFO | No ranking items returned; finished.
 2026-12-26 23:11:05 | INFO | Finished. Stats={"seen": 38, "saved": 0, "no_stream": 38, "skipped_series": 0, "errors": 0} | output=/home/runner/work/traandaa/traandaa/trending.json | log=/home/runner/work/traandaa/traandaa/scraper_debug.log
+2026-12-27 02:59:08 | INFO | Starting scraper. Output=/home/runner/work/traandaa/traandaa/trending.json existing_records=42
+2026-12-27 02:59:08 | INFO | Opening ranking page to initialize session.
+2026-12-27 02:59:09 | INFO | Initial page HTTP status: 200
+2026-12-27 02:59:09 | INFO | Session token cookie present: False
+2026-12-27 02:59:09 | WARNING | No session token cookie found. Requests will rely on session cookies or MOVIEBOX_JWT if configured.
+2026-12-27 02:59:09 | INFO | Fetching ranking page 1
+2026-12-27 02:59:09 | INFO | Ranking API page=1 HTTP=200 final_url=https://h5-api.aoneroom.com/wefeed-h5api-bff/ranking-list/content
+2026-12-27 02:59:09 | INFO | Page 1 returned 14 items.
+2026-12-27 02:59:09 | INFO | Movie: Tum Rahe Na Tum [Hindi][CAM] | id=3362288739530727696 | action=refresh
+2026-12-27 02:59:09 | DEBUG | Player page title=Tum Rahe Na Tum [Hindi][CAM] HTTP=200
+2026-12-27 02:59:11 | INFO | Play API title=Tum Rahe Na Tum [Hindi][CAM] HTTP=200
+2026-12-27 02:59:11 | DEBUG | Play API application status title=Tum Rahe Na Tum [Hindi][CAM] code=0 message=ok
+2026-12-27 02:59:11 | INFO | Stream inventory title=Tum Rahe Na Tum [Hindi][CAM] streams=1 dash=0 hasResource=True apiVipLocked=False maxResolution=10000
+2026-12-27 02:59:11 | INFO |   Stream candidate title=Tum Rahe Na Tum [Hindi][CAM] format=MP4 resolution= url_present=True vipLocked=False fields=codecName,duration,format,id,resolutions,signCookie,signHeaderKey,size,url,vipLocked
+2026-12-27 02:59:11 | WARNING | No usable unlocked stream for Tum Rahe Na Tum [Hindi][CAM]. API hasResource=True vipLocked=False. Locked/empty URLs are not treated as playable.
+2026-12-27 02:59:11 | WARNING | No available stream; keeping existing record unchanged: Tum Rahe Na Tum [Hindi][CAM]
+2026-12-27 02:59:11 | INFO | Movie: Maatrubhumi [Hindi][CAM] | id=6462905792856577568 | action=refresh
+2026-12-27 02:59:11 | DEBUG | Player page title=Maatrubhumi [Hindi][CAM] HTTP=200
+2026-12-27 02:59:11 | INFO | Play API title=Maatrubhumi [Hindi][CAM] HTTP=200
+2026-12-27 02:59:11 | DEBUG | Play API application status title=Maatrubhumi [Hindi][CAM] code=0 message=ok
+2026-12-27 02:59:11 | INFO | Stream inventory title=Maatrubhumi [Hindi][CAM] streams=1 dash=0 hasResource=True apiVipLocked=False maxResolution=10000
+2026-12-27 02:59:11 | INFO |   Stream candidate title=Maatrubhumi [Hindi][CAM] format=MP4 resolution= url_present=True vipLocked=False fields=codecName,duration,format,id,resolutions,signCookie,signHeaderKey,size,url,vipLocked
+2026-12-27 02:59:11 | WARNING | No usable unlocked stream for Maatrubhumi [Hindi][CAM]. API hasResource=True vipLocked=False. Locked/empty URLs are not treated as playable.
+2026-12-27 02:59:11 | WARNING | No available stream; keeping existing record unchanged: Maatrubhumi [Hindi][CAM]
+2026-12-27 02:59:11 | INFO | Movie: Yeh Prem Mol Liya [Hindi][CAM] | id=6356336769721954816 | action=refresh
+2026-12-27 02:59:11 | DEBUG | Player page title=Yeh Prem Mol Liya [Hindi][CAM] HTTP=200
+2026-12-27 02:59:11 | INFO | Play API title=Yeh Prem Mol Liya [Hindi][CAM] HTTP=200
+2026-12-27 02:59:11 | DEBUG | Play API application status title=Yeh Prem Mol Liya [Hindi][CAM] code=0 message=ok
+2026-12-27 02:59:11 | INFO | Stream inventory title=Yeh Prem Mol Liya [Hindi][CAM] streams=1 dash=0 hasResource=True apiVipLocked=False maxResolution=10000
+2026-12-27 02:59:11 | INFO |   Stream candidate title=Yeh Prem Mol Liya [Hindi][CAM] format=MP4 resolution= url_present=True vipLocked=False fields=codecName,duration,format,id,resolutions,signCookie,signHeaderKey,size,url,vipLocked
+2026-12-27 02:59:11 | WARNING | No usable unlocked stream for Yeh Prem Mol Liya [Hindi][CAM]. API hasResource=True vipLocked=False. Locked/empty URLs are not treated as playable.
+2026-12-27 02:59:11 | WARNING | No available stream; keeping existing record unchanged: Yeh Prem Mol Liya [Hindi][CAM]
+2026-12-27 02:59:11 | INFO | Movie: Pastt Tense [Hindi][CAM] | id=8458039184492752728 | action=refresh
+2026-12-27 02:59:11 | DEBUG | Player page title=Pastt Tense [Hindi][CAM] HTTP=200
+2026-12-27 02:59:11 | INFO | Play API title=Pastt Tense [Hindi][CAM] HTTP=200
+2026-12-27 02:59:11 | DEBUG | Play API application status title=Pastt Tense [Hindi][CAM] code=0 message=ok
+2026-12-27 02:59:11 | INFO | Stream inventory title=Pastt Tense [Hindi][CAM] streams=1 dash=0 hasResource=True apiVipLocked=False maxResolution=10000
+2026-12-27 02:59:11 | INFO |   Stream candidate title=Pastt Tense [Hindi][CAM] format=MP4 resolution= url_present=True vipLocked=False fields=codecName,duration,format,id,resolutions,signCookie,signHeaderKey,size,url,vipLocked
+2026-12-27 02:59:11 | WARNING | No usable unlocked stream for Pastt Tense [Hindi][CAM]. API hasResource=True vipLocked=False. Locked/empty URLs are not treated as playable.
+2026-12-27 02:59:11 | WARNING | No available stream; keeping existing record unchanged: Pastt Tense [Hindi][CAM]
+2026-12-27 02:59:11 | INFO | Movie: Ghar No.666 [Hindi][CAM] | id=3677608917527418824 | action=refresh
+2026-12-27 02:59:11 | DEBUG | Player page title=Ghar No.666 [Hindi][CAM] HTTP=200
+2026-12-27 02:59:12 | INFO | Play API title=Ghar No.666 [Hindi][CAM] HTTP=200
+2026-12-27 02:59:12 | DEBUG | Play API application status title=Ghar No.666 [Hindi][CAM] code=0 message=ok
+2026-12-27 02:59:12 | INFO | Stream inventory title=Ghar No.666 [Hindi][CAM] streams=1 dash=0 hasResource=True apiVipLocked=False maxResolution=10000
+2026-12-27 02:59:12 | INFO |   Stream candidate title=Ghar No.666 [Hindi][CAM] format=MP4 resolution= url_present=True vipLocked=False fields=codecName,duration,format,id,resolutions,signCookie,signHeaderKey,size,url,vipLocked
+2026-12-27 02:59:12 | WARNING | No usable unlocked stream for Ghar No.666 [Hindi][CAM]. API hasResource=True vipLocked=False. Locked/empty URLs are not treated as playable.
+2026-12-27 02:59:12 | WARNING | No available stream; keeping existing record unchanged: Ghar No.666 [Hindi][CAM]
+2026-12-27 02:59:12 | INFO | Movie: The Ink-Stained Hand and the Missing Thumb [Hindi][CAM] | id=4282575608292562888 | action=refresh
+2026-12-27 02:59:12 | DEBUG | Player page title=The Ink-Stained Hand and the Missing Thumb [Hindi][CAM] HTTP=200
+2026-12-27 02:59:12 | INFO | Play API title=The Ink-Stained Hand and the Missing Thumb [Hindi][CAM] HTTP=200
+2026-12-27 02:59:12 | DEBUG | Play API application status title=The Ink-Stained Hand and the Missing Thumb [Hindi][CAM] code=0 message=ok
+2026-12-27 02:59:12 | INFO | Stream inventory title=The Ink-Stained Hand and the Missing Thumb [Hindi][CAM] streams=1 dash=0 hasResource=True apiVipLocked=False maxResolution=10000
+2026-12-27 02:59:12 | INFO |   Stream candidate title=The Ink-Stained Hand and the Missing Thumb [Hindi][CAM] format=MP4 resolution= url_present=True vipLocked=False fields=codecName,duration,format,id,resolutions,signCookie,signHeaderKey,size,url,vipLocked
+2026-12-27 02:59:12 | WARNING | No usable unlocked stream for The Ink-Stained Hand and the Missing Thumb [Hindi][CAM]. API hasResource=True vipLocked=False. Locked/empty URLs are not treated as playable.
+2026-12-27 02:59:12 | WARNING | No available stream; keeping existing record unchanged: The Ink-Stained Hand and the Missing Thumb [Hindi][CAM]
+2026-12-27 02:59:12 | INFO | Movie: Nanhey Dil [Hindi][CAM] | id=3483864909899780456 | action=refresh
+2026-12-27 02:59:12 | DEBUG | Player page title=Nanhey Dil [Hindi][CAM] HTTP=200
+2026-12-27 02:59:12 | INFO | Play API title=Nanhey Dil [Hindi][CAM] HTTP=200
+2026-12-27 02:59:12 | DEBUG | Play API application status title=Nanhey Dil [Hindi][CAM] code=0 message=ok
+2026-12-27 02:59:12 | INFO | Stream inventory title=Nanhey Dil [Hindi][CAM] streams=1 dash=0 hasResource=True apiVipLocked=False maxResolution=10000
+2026-12-27 02:59:12 | INFO |   Stream candidate title=Nanhey Dil [Hindi][CAM] format=MP4 resolution= url_present=True vipLocked=False fields=codecName,duration,format,id,resolutions,signCookie,signHeaderKey,size,url,vipLocked
+2026-12-27 02:59:12 | WARNING | No usable unlocked stream for Nanhey Dil [Hindi][CAM]. API hasResource=True vipLocked=False. Locked/empty URLs are not treated as playable.
+2026-12-27 02:59:12 | WARNING | No available stream; keeping existing record unchanged: Nanhey Dil [Hindi][CAM]
+2026-12-27 02:59:12 | INFO | Movie: Kalli Kheti [Hindi][CAM] | id=9057350923747486224 | action=refresh
+2026-12-27 02:59:12 | DEBUG | Player page title=Kalli Kheti [Hindi][CAM] HTTP=200
+2026-12-27 02:59:13 | INFO | Play API title=Kalli Kheti [Hindi][CAM] HTTP=200
+2026-12-27 02:59:13 | DEBUG | Play API application status title=Kalli Kheti [Hindi][CAM] code=0 message=ok
+2026-12-27 02:59:13 | INFO | Stream inventory title=Kalli Kheti [Hindi][CAM] streams=1 dash=0 hasResource=True apiVipLocked=False maxResolution=10000
+2026-12-27 02:59:13 | INFO |   Stream candidate title=Kalli Kheti [Hindi][CAM] format=MP4 resolution= url_present=True vipLocked=False fields=codecName,duration,format,id,resolutions,signCookie,signHeaderKey,size,url,vipLocked
+2026-12-27 02:59:13 | WARNING | No usable unlocked stream for Kalli Kheti [Hindi][CAM]. API hasResource=True vipLocked=False. Locked/empty URLs are not treated as playable.
+2026-12-27 02:59:13 | WARNING | No available stream; keeping existing record unchanged: Kalli Kheti [Hindi][CAM]
+2026-12-27 02:59:13 | INFO | Movie: Godzilla Minus Zero [Hindi][CAM] | id=5471446341354151504 | action=refresh
+2026-12-27 02:59:13 | DEBUG | Player page title=Godzilla Minus Zero [Hindi][CAM] HTTP=200
+2026-12-27 02:59:13 | INFO | Play API title=Godzilla Minus Zero [Hindi][CAM] HTTP=200
+2026-12-27 02:59:13 | DEBUG | Play API application status title=Godzilla Minus Zero [Hindi][CAM] code=0 message=ok
+2026-12-27 02:59:13 | INFO | Stream inventory title=Godzilla Minus Zero [Hindi][CAM] streams=1 dash=0 hasResource=True apiVipLocked=False maxResolution=10000
+2026-12-27 02:59:13 | INFO |   Stream candidate title=Godzilla Minus Zero [Hindi][CAM] format=MP4 resolution= url_present=True vipLocked=False fields=codecName,duration,format,id,resolutions,signCookie,signHeaderKey,size,url,vipLocked
+2026-12-27 02:59:13 | WARNING | No usable unlocked stream for Godzilla Minus Zero [Hindi][CAM]. API hasResource=True vipLocked=False. Locked/empty URLs are not treated as playable.
+2026-12-27 02:59:13 | WARNING | No available stream; keeping existing record unchanged: Godzilla Minus Zero [Hindi][CAM]
+2026-12-27 02:59:13 | INFO | Movie: Pratap [Hindi][CAM] | id=3895212791334166376 | action=refresh
+2026-12-27 02:59:13 | DEBUG | Player page title=Pratap [Hindi][CAM] HTTP=200
+2026-12-27 02:59:13 | INFO | Play API title=Pratap [Hindi][CAM] HTTP=200
+2026-12-27 02:59:13 | DEBUG | Play API application status title=Pratap [Hindi][CAM] code=0 message=ok
+2026-12-27 02:59:13 | INFO | Stream inventory title=Pratap [Hindi][CAM] streams=1 dash=0 hasResource=True apiVipLocked=False maxResolution=10000
+2026-12-27 02:59:13 | INFO |   Stream candidate title=Pratap [Hindi][CAM] format=MP4 resolution= url_present=True vipLocked=False fields=codecName,duration,format,id,resolutions,signCookie,signHeaderKey,size,url,vipLocked
+2026-12-27 02:59:13 | WARNING | No usable unlocked stream for Pratap [Hindi][CAM]. API hasResource=True vipLocked=False. Locked/empty URLs are not treated as playable.
+2026-12-27 02:59:13 | WARNING | No available stream; keeping existing record unchanged: Pratap [Hindi][CAM]
+2026-12-27 02:59:13 | INFO | Movie: Tum Mere Ho [Hindi][CAM] | id=7828799975680632192 | action=refresh
+2026-12-27 02:59:13 | DEBUG | Player page title=Tum Mere Ho [Hindi][CAM] HTTP=200
+2026-12-27 02:59:14 | INFO | Play API title=Tum Mere Ho [Hindi][CAM] HTTP=200
+2026-12-27 02:59:14 | DEBUG | Play API application status title=Tum Mere Ho [Hindi][CAM] code=0 message=ok
+2026-12-27 02:59:14 | INFO | Stream inventory title=Tum Mere Ho [Hindi][CAM] streams=1 dash=0 hasResource=True apiVipLocked=False maxResolution=10000
+2026-12-27 02:59:14 | INFO |   Stream candidate title=Tum Mere Ho [Hindi][CAM] format=MP4 resolution= url_present=True vipLocked=False fields=codecName,duration,format,id,resolutions,signCookie,signHeaderKey,size,url,vipLocked
+2026-12-27 02:59:14 | WARNING | No usable unlocked stream for Tum Mere Ho [Hindi][CAM]. API hasResource=True vipLocked=False. Locked/empty URLs are not treated as playable.
+2026-12-27 02:59:14 | WARNING | No available stream; keeping existing record unchanged: Tum Mere Ho [Hindi][CAM]
+2026-12-27 02:59:14 | INFO | Movie: Shree Ramayan Katha [Hindi][CAM] | id=7103991314966364440 | action=refresh
+2026-12-27 02:59:14 | DEBUG | Player page title=Shree Ramayan Katha [Hindi][CAM] HTTP=200
+2026-12-27 02:59:14 | INFO | Play API title=Shree Ramayan Katha [Hindi][CAM] HTTP=200
+2026-12-27 02:59:14 | DEBUG | Play API application status title=Shree Ramayan Katha [Hindi][CAM] code=0 message=ok
+2026-12-27 02:59:14 | INFO | Stream inventory title=Shree Ramayan Katha [Hindi][CAM] streams=1 dash=0 hasResource=True apiVipLocked=False maxResolution=10000
+2026-12-27 02:59:14 | INFO |   Stream candidate title=Shree Ramayan Katha [Hindi][CAM] format=MP4 resolution= url_present=True vipLocked=False fields=codecName,duration,format,id,resolutions,signCookie,signHeaderKey,size,url,vipLocked
+2026-12-27 02:59:14 | WARNING | No usable unlocked stream for Shree Ramayan Katha [Hindi][CAM]. API hasResource=True vipLocked=False. Locked/empty URLs are not treated as playable.
+2026-12-27 02:59:14 | WARNING | No available stream; keeping existing record unchanged: Shree Ramayan Katha [Hindi][CAM]
+2026-12-27 02:59:14 | INFO | Movie: City Lights [Hindi][CAM] | id=3363624912446449888 | action=refresh
+2026-12-27 02:59:14 | DEBUG | Player page title=City Lights [Hindi][CAM] HTTP=200
+2026-12-27 02:59:14 | INFO | Play API title=City Lights [Hindi][CAM] HTTP=200
+2026-12-27 02:59:14 | DEBUG | Play API application status title=City Lights [Hindi][CAM] code=0 message=ok
+2026-12-27 02:59:14 | INFO | Stream inventory title=City Lights [Hindi][CAM] streams=1 dash=0 hasResource=True apiVipLocked=False maxResolution=10000
+2026-12-27 02:59:14 | INFO |   Stream candidate title=City Lights [Hindi][CAM] format=MP4 resolution= url_present=True vipLocked=False fields=codecName,duration,format,id,resolutions,signCookie,signHeaderKey,size,url,vipLocked
+2026-12-27 02:59:14 | WARNING | No usable unlocked stream for City Lights [Hindi][CAM]. API hasResource=True vipLocked=False. Locked/empty URLs are not treated as playable.
+2026-12-27 02:59:14 | WARNING | No available stream; keeping existing record unchanged: City Lights [Hindi][CAM]
+2026-12-27 02:59:14 | INFO | Movie: Hari Ka Om [Hindi][CAM] | id=5365622027967689232 | action=refresh
+2026-12-27 02:59:14 | DEBUG | Player page title=Hari Ka Om [Hindi][CAM] HTTP=200
+2026-12-27 02:59:15 | INFO | Play API title=Hari Ka Om [Hindi][CAM] HTTP=200
+2026-12-27 02:59:15 | DEBUG | Play API application status title=Hari Ka Om [Hindi][CAM] code=0 message=ok
+2026-12-27 02:59:15 | INFO | Stream inventory title=Hari Ka Om [Hindi][CAM] streams=1 dash=0 hasResource=True apiVipLocked=False maxResolution=10000
+2026-12-27 02:59:15 | INFO |   Stream candidate title=Hari Ka Om [Hindi][CAM] format=MP4 resolution= url_present=True vipLocked=False fields=codecName,duration,format,id,resolutions,signCookie,signHeaderKey,size,url,vipLocked
+2026-12-27 02:59:15 | WARNING | No usable unlocked stream for Hari Ka Om [Hindi][CAM]. API hasResource=True vipLocked=False. Locked/empty URLs are not treated as playable.
+2026-12-27 02:59:15 | WARNING | No available stream; keeping existing record unchanged: Hari Ka Om [Hindi][CAM]
+2026-12-27 02:59:15 | INFO | Saved 42 records to /home/runner/work/traandaa/traandaa/trending.json
+2026-12-27 02:59:15 | INFO | Fetching ranking page 2
+2026-12-27 02:59:16 | INFO | Ranking API page=2 HTTP=200 final_url=https://h5-api.aoneroom.com/wefeed-h5api-bff/ranking-list/content
+2026-12-27 02:59:16 | INFO | Page 2 returned 17 items.
+2026-12-27 02:59:16 | INFO | Movie: Dil Deewana Ho Gaya [Hindi][CAM] | id=4262232096262997976 | action=refresh
+2026-12-27 02:59:16 | DEBUG | Player page title=Dil Deewana Ho Gaya [Hindi][CAM] HTTP=200
+2026-12-27 02:59:16 | INFO | Play API title=Dil Deewana Ho Gaya [Hindi][CAM] HTTP=200
+2026-12-27 02:59:16 | DEBUG | Play API application status title=Dil Deewana Ho Gaya [Hindi][CAM] code=0 message=ok
+2026-12-27 02:59:16 | INFO | Stream inventory title=Dil Deewana Ho Gaya [Hindi][CAM] streams=1 dash=0 hasResource=True apiVipLocked=False maxResolution=10000
+2026-12-27 02:59:16 | INFO |   Stream candidate title=Dil Deewana Ho Gaya [Hindi][CAM] format=MP4 resolution= url_present=True vipLocked=False fields=codecName,duration,format,id,resolutions,signCookie,signHeaderKey,size,url,vipLocked
+2026-12-27 02:59:16 | WARNING | No usable unlocked stream for Dil Deewana Ho Gaya [Hindi][CAM]. API hasResource=True vipLocked=False. Locked/empty URLs are not treated as playable.
+2026-12-27 02:59:16 | WARNING | No available stream; keeping existing record unchanged: Dil Deewana Ho Gaya [Hindi][CAM]
+2026-12-27 02:59:16 | INFO | Movie: Unmadham[CAM] [Hindi] | id=7161927451671941880 | action=refresh
+2026-12-27 02:59:16 | DEBUG | Player page title=Unmadham[CAM] [Hindi] HTTP=200
+2026-12-27 02:59:16 | INFO | Play API title=Unmadham[CAM] [Hindi] HTTP=200
+2026-12-27 02:59:16 | DEBUG | Play API application status title=Unmadham[CAM] [Hindi] code=0 message=ok
+2026-12-27 02:59:16 | INFO | Stream inventory title=Unmadham[CAM] [Hindi] streams=1 dash=0 hasResource=True apiVipLocked=False maxResolution=10000
+2026-12-27 02:59:16 | INFO |   Stream candidate title=Unmadham[CAM] [Hindi] format=MP4 resolution= url_present=True vipLocked=False fields=codecName,duration,format,id,resolutions,signCookie,signHeaderKey,size,url,vipLocked
+2026-12-27 02:59:16 | WARNING | No usable unlocked stream for Unmadham[CAM] [Hindi]. API hasResource=True vipLocked=False. Locked/empty URLs are not treated as playable.
+2026-12-27 02:59:16 | WARNING | No available stream; keeping existing record unchanged: Unmadham[CAM] [Hindi]
+2026-12-27 02:59:16 | INFO | Movie: The Bose Files: Sach Ya Sazish [Hindi][CAM] | id=1786017561302157272 | action=refresh
+2026-12-27 02:59:16 | DEBUG | Player page title=The Bose Files: Sach Ya Sazish [Hindi][CAM] HTTP=200
+2026-12-27 02:59:16 | INFO | Play API title=The Bose Files: Sach Ya Sazish [Hindi][CAM] HTTP=200
+2026-12-27 02:59:16 | DEBUG | Play API application status title=The Bose Files: Sach Ya Sazish [Hindi][CAM] code=0 message=ok
+2026-12-27 02:59:16 | INFO | Stream inventory title=The Bose Files: Sach Ya Sazish [Hindi][CAM] streams=1 dash=0 hasResource=True apiVipLocked=False maxResolution=10000
+2026-12-27 02:59:16 | INFO |   Stream candidate title=The Bose Files: Sach Ya Sazish [Hindi][CAM] format=MP4 resolution= url_present=True vipLocked=False fields=codecName,duration,format,id,resolutions,signCookie,signHeaderKey,size,url,vipLocked
+2026-12-27 02:59:16 | WARNING | No usable unlocked stream for The Bose Files: Sach Ya Sazish [Hindi][CAM]. API hasResource=True vipLocked=False. Locked/empty URLs are not treated as playable.
+2026-12-27 02:59:16 | WARNING | No available stream; keeping existing record unchanged: The Bose Files: Sach Ya Sazish [Hindi][CAM]
+2026-12-27 02:59:16 | INFO | Movie: Rahun Main Tere Rubaru [Hindi][CAM] | id=981453544039536016 | action=refresh
+2026-12-27 02:59:16 | DEBUG | Player page title=Rahun Main Tere Rubaru [Hindi][CAM] HTTP=200
+2026-12-27 02:59:17 | INFO | Play API title=Rahun Main Tere Rubaru [Hindi][CAM] HTTP=200
+2026-12-27 02:59:17 | DEBUG | Play API application status title=Rahun Main Tere Rubaru [Hindi][CAM] code=0 message=ok
+2026-12-27 02:59:17 | INFO | Stream inventory title=Rahun Main Tere Rubaru [Hindi][CAM] streams=1 dash=0 hasResource=True apiVipLocked=False maxResolution=10000
+2026-12-27 02:59:17 | INFO |   Stream candidate title=Rahun Main Tere Rubaru [Hindi][CAM] format=MP4 resolution= url_present=True vipLocked=False fields=codecName,duration,format,id,resolutions,signCookie,signHeaderKey,size,url,vipLocked
+2026-12-27 02:59:17 | WARNING | No usable unlocked stream for Rahun Main Tere Rubaru [Hindi][CAM]. API hasResource=True vipLocked=False. Locked/empty URLs are not treated as playable.
+2026-12-27 02:59:17 | WARNING | No available stream; keeping existing record unchanged: Rahun Main Tere Rubaru [Hindi][CAM]
+2026-12-27 02:59:17 | INFO | Movie: Mahaprabhu Jagannath [Hindi][CAM] | id=4622722376592152240 | action=refresh
+2026-12-27 02:59:17 | DEBUG | Player page title=Mahaprabhu Jagannath [Hindi][CAM] HTTP=200
+2026-12-27 02:59:17 | INFO | Play API title=Mahaprabhu Jagannath [Hindi][CAM] HTTP=200
+2026-12-27 02:59:17 | DEBUG | Play API application status title=Mahaprabhu Jagannath [Hindi][CAM] code=0 message=ok
+2026-12-27 02:59:17 | INFO | Stream inventory title=Mahaprabhu Jagannath [Hindi][CAM] streams=1 dash=0 hasResource=True apiVipLocked=False maxResolution=10000
+2026-12-27 02:59:17 | INFO |   Stream candidate title=Mahaprabhu Jagannath [Hindi][CAM] format=MP4 resolution= url_present=True vipLocked=False fields=codecName,duration,format,id,resolutions,signCookie,signHeaderKey,size,url,vipLocked
+2026-12-27 02:59:17 | WARNING | No usable unlocked stream for Mahaprabhu Jagannath [Hindi][CAM]. API hasResource=True vipLocked=False. Locked/empty URLs are not treated as playable.
+2026-12-27 02:59:17 | WARNING | No available stream; keeping existing record unchanged: Mahaprabhu Jagannath [Hindi][CAM]
+2026-12-27 02:59:17 | INFO | Movie: Mardini[CAM] [Hindi] | id=4453277404139867752 | action=refresh
+2026-12-27 02:59:17 | DEBUG | Player page title=Mardini[CAM] [Hindi] HTTP=200
+2026-12-27 02:59:17 | INFO | Play API title=Mardini[CAM] [Hindi] HTTP=200
+2026-12-27 02:59:17 | DEBUG | Play API application status title=Mardini[CAM] [Hindi] code=0 message=ok
+2026-12-27 02:59:17 | INFO | Stream inventory title=Mardini[CAM] [Hindi] streams=1 dash=0 hasResource=True apiVipLocked=False maxResolution=10000
+2026-12-27 02:59:17 | INFO |   Stream candidate title=Mardini[CAM] [Hindi] format=MP4 resolution= url_present=True vipLocked=False fields=codecName,duration,format,id,resolutions,signCookie,signHeaderKey,size,url,vipLocked
+2026-12-27 02:59:17 | WARNING | No usable unlocked stream for Mardini[CAM] [Hindi]. API hasResource=True vipLocked=False. Locked/empty URLs are not treated as playable.
+2026-12-27 02:59:17 | WARNING | No available stream; keeping existing record unchanged: Mardini[CAM] [Hindi]
+2026-12-27 02:59:17 | INFO | Movie: Angikaaram[CAM] [Hindi] | id=82419272970036008 | action=refresh
+2026-12-27 02:59:17 | DEBUG | Player page title=Angikaaram[CAM] [Hindi] HTTP=200
+2026-12-27 02:59:17 | INFO | Play API title=Angikaaram[CAM] [Hindi] HTTP=200
+2026-12-27 02:59:17 | DEBUG | Play API application status title=Angikaaram[CAM] [Hindi] code=0 message=ok
+2026-12-27 02:59:17 | INFO | Stream inventory title=Angikaaram[CAM] [Hindi] streams=1 dash=0 hasResource=True apiVipLocked=False maxResolution=10000
+2026-12-27 02:59:17 | INFO |   Stream candidate title=Angikaaram[CAM] [Hindi] format=MP4 resolution= url_present=True vipLocked=False fields=codecName,duration,format,id,resolutions,signCookie,signHeaderKey,size,url,vipLocked
+2026-12-27 02:59:17 | WARNING | No usable unlocked stream for Angikaaram[CAM] [Hindi]. API hasResource=True vipLocked=False. Locked/empty URLs are not treated as playable.
+2026-12-27 02:59:17 | WARNING | No available stream; keeping existing record unchanged: Angikaaram[CAM] [Hindi]
+2026-12-27 02:59:17 | INFO | Movie: 7 Dogs [Hindi][CAM] | id=7765493192824610712 | action=refresh
+2026-12-27 02:59:17 | DEBUG | Player page title=7 Dogs [Hindi][CAM] HTTP=200
+2026-12-27 02:59:18 | INFO | Play API title=7 Dogs [Hindi][CAM] HTTP=200
+2026-12-27 02:59:18 | DEBUG | Play API application status title=7 Dogs [Hindi][CAM] code=0 message=ok
+2026-12-27 02:59:18 | INFO | Stream inventory title=7 Dogs [Hindi][CAM] streams=1 dash=0 hasResource=True apiVipLocked=False maxResolution=10000
+2026-12-27 02:59:18 | INFO |   Stream candidate title=7 Dogs [Hindi][CAM] format=MP4 resolution= url_present=True vipLocked=False fields=codecName,duration,format,id,resolutions,signCookie,signHeaderKey,size,url,vipLocked
+2026-12-27 02:59:18 | WARNING | No usable unlocked stream for 7 Dogs [Hindi][CAM]. API hasResource=True vipLocked=False. Locked/empty URLs are not treated as playable.
+2026-12-27 02:59:18 | WARNING | No available stream; keeping existing record unchanged: 7 Dogs [Hindi][CAM]
+2026-12-27 02:59:18 | INFO | Movie: Virginia Woolf's Night & Day [Hindi][CAM] | id=7435575700889160728 | action=refresh
+2026-12-27 02:59:18 | DEBUG | Player page title=Virginia Woolf's Night & Day [Hindi][CAM] HTTP=200
+2026-12-27 02:59:18 | INFO | Play API title=Virginia Woolf's Night & Day [Hindi][CAM] HTTP=200
+2026-12-27 02:59:18 | DEBUG | Play API application status title=Virginia Woolf's Night & Day [Hindi][CAM] code=0 message=ok
+2026-12-27 02:59:18 | INFO | Stream inventory title=Virginia Woolf's Night & Day [Hindi][CAM] streams=1 dash=0 hasResource=True apiVipLocked=False maxResolution=10000
+2026-12-27 02:59:18 | INFO |   Stream candidate title=Virginia Woolf's Night & Day [Hindi][CAM] format=MP4 resolution= url_present=True vipLocked=False fields=codecName,duration,format,id,resolutions,signCookie,signHeaderKey,size,url,vipLocked
+2026-12-27 02:59:18 | WARNING | No usable unlocked stream for Virginia Woolf's Night & Day [Hindi][CAM]. API hasResource=True vipLocked=False. Locked/empty URLs are not treated as playable.
+2026-12-27 02:59:18 | WARNING | No available stream; keeping existing record unchanged: Virginia Woolf's Night & Day [Hindi][CAM]
+2026-12-27 02:59:18 | INFO | Movie: Shree Baba Neeb Karori Maharaj [Hindi][CAM] | id=4548952834359943408 | action=refresh
+2026-12-27 02:59:18 | DEBUG | Player page title=Shree Baba Neeb Karori Maharaj [Hindi][CAM] HTTP=200
+2026-12-27 02:59:18 | INFO | Play API title=Shree Baba Neeb Karori Maharaj [Hindi][CAM] HTTP=200
+2026-12-27 02:59:18 | DEBUG | Play API application status title=Shree Baba Neeb Karori Maharaj [Hindi][CAM] code=0 message=ok
+2026-12-27 02:59:18 | INFO | Stream inventory title=Shree Baba Neeb Karori Maharaj [Hindi][CAM] streams=1 dash=0 hasResource=True apiVipLocked=False maxResolution=10000
+2026-12-27 02:59:18 | INFO |   Stream candidate title=Shree Baba Neeb Karori Maharaj [Hindi][CAM] format=MP4 resolution= url_present=True vipLocked=False fields=codecName,duration,format,id,resolutions,signCookie,signHeaderKey,size,url,vipLocked
+2026-12-27 02:59:18 | WARNING | No usable unlocked stream for Shree Baba Neeb Karori Maharaj [Hindi][CAM]. API hasResource=True vipLocked=False. Locked/empty URLs are not treated as playable.
+2026-12-27 02:59:18 | WARNING | No available stream; keeping existing record unchanged: Shree Baba Neeb Karori Maharaj [Hindi][CAM]
+2026-12-27 02:59:18 | INFO | Movie: Obsess [Hindi][CAM] | id=8704473468655519768 | action=refresh
+2026-12-27 02:59:18 | DEBUG | Player page title=Obsess [Hindi][CAM] HTTP=200
+2026-12-27 02:59:18 | INFO | Play API title=Obsess [Hindi][CAM] HTTP=200
+2026-12-27 02:59:18 | DEBUG | Play API application status title=Obsess [Hindi][CAM] code=0 message=ok
+2026-12-27 02:59:18 | INFO | Stream inventory title=Obsess [Hindi][CAM] streams=1 dash=0 hasResource=True apiVipLocked=False maxResolution=10000
+2026-12-27 02:59:18 | INFO |   Stream candidate title=Obsess [Hindi][CAM] format=MP4 resolution= url_present=True vipLocked=False fields=codecName,duration,format,id,resolutions,signCookie,signHeaderKey,size,url,vipLocked
+2026-12-27 02:59:18 | WARNING | No usable unlocked stream for Obsess [Hindi][CAM]. API hasResource=True vipLocked=False. Locked/empty URLs are not treated as playable.
+2026-12-27 02:59:18 | WARNING | No available stream; keeping existing record unchanged: Obsess [Hindi][CAM]
+2026-12-27 02:59:18 | INFO | Movie: Bhamardo [Hindi][CAM] | id=5562455594549794192 | action=refresh
+2026-12-27 02:59:18 | DEBUG | Player page title=Bhamardo [Hindi][CAM] HTTP=200
+2026-12-27 02:59:18 | INFO | Play API title=Bhamardo [Hindi][CAM] HTTP=200
+2026-12-27 02:59:18 | DEBUG | Play API application status title=Bhamardo [Hindi][CAM] code=0 message=ok
+2026-12-27 02:59:18 | INFO | Stream inventory title=Bhamardo [Hindi][CAM] streams=1 dash=0 hasResource=True apiVipLocked=False maxResolution=10000
+2026-12-27 02:59:18 | INFO |   Stream candidate title=Bhamardo [Hindi][CAM] format=MP4 resolution= url_present=True vipLocked=False fields=codecName,duration,format,id,resolutions,signCookie,signHeaderKey,size,url,vipLocked
+2026-12-27 02:59:18 | WARNING | No usable unlocked stream for Bhamardo [Hindi][CAM]. API hasResource=True vipLocked=False. Locked/empty URLs are not treated as playable.
+2026-12-27 02:59:18 | WARNING | No available stream; keeping existing record unchanged: Bhamardo [Hindi][CAM]
+2026-12-27 02:59:18 | INFO | Movie: Indian Institute of Zombies [Hindi][CAM] | id=8839249642261989400 | action=refresh
+2026-12-27 02:59:18 | DEBUG | Player page title=Indian Institute of Zombies [Hindi][CAM] HTTP=200
+2026-12-27 02:59:19 | INFO | Play API title=Indian Institute of Zombies [Hindi][CAM] HTTP=200
+2026-12-27 02:59:19 | DEBUG | Play API application status title=Indian Institute of Zombies [Hindi][CAM] code=0 message=ok
+2026-12-27 02:59:19 | INFO | Stream inventory title=Indian Institute of Zombies [Hindi][CAM] streams=1 dash=0 hasResource=True apiVipLocked=False maxResolution=10000
+2026-12-27 02:59:19 | INFO |   Stream candidate title=Indian Institute of Zombies [Hindi][CAM] format=MP4 resolution= url_present=True vipLocked=False fields=codecName,duration,format,id,resolutions,signCookie,signHeaderKey,size,url,vipLocked
+2026-12-27 02:59:19 | WARNING | No usable unlocked stream for Indian Institute of Zombies [Hindi][CAM]. API hasResource=True vipLocked=False. Locked/empty URLs are not treated as playable.
+2026-12-27 02:59:19 | WARNING | No available stream; keeping existing record unchanged: Indian Institute of Zombies [Hindi][CAM]
+2026-12-27 02:59:19 | INFO | Movie: Ready or Not 2: Here I Come [Hindi][CAM] | id=1238697317067277384 | action=refresh
+2026-12-27 02:59:19 | DEBUG | Player page title=Ready or Not 2: Here I Come [Hindi][CAM] HTTP=200
+2026-12-27 02:59:19 | INFO | Play API title=Ready or Not 2: Here I Come [Hindi][CAM] HTTP=200
+2026-12-27 02:59:19 | DEBUG | Play API application status title=Ready or Not 2: Here I Come [Hindi][CAM] code=0 message=ok
+2026-12-27 02:59:19 | INFO | Stream inventory title=Ready or Not 2: Here I Come [Hindi][CAM] streams=1 dash=0 hasResource=True apiVipLocked=False maxResolution=10000
+2026-12-27 02:59:19 | INFO |   Stream candidate title=Ready or Not 2: Here I Come [Hindi][CAM] format=MP4 resolution= url_present=True vipLocked=False fields=codecName,duration,format,id,resolutions,signCookie,signHeaderKey,size,url,vipLocked
+2026-12-27 02:59:19 | WARNING | No usable unlocked stream for Ready or Not 2: Here I Come [Hindi][CAM]. API hasResource=True vipLocked=False. Locked/empty URLs are not treated as playable.
+2026-12-27 02:59:19 | WARNING | No available stream; keeping existing record unchanged: Ready or Not 2: Here I Come [Hindi][CAM]
+2026-12-27 02:59:19 | INFO | Movie: Ramyaa [Hindi][CAM] | id=1276499523262629624 | action=refresh
+2026-12-27 02:59:19 | DEBUG | Player page title=Ramyaa [Hindi][CAM] HTTP=200
+2026-12-27 02:59:19 | INFO | Play API title=Ramyaa [Hindi][CAM] HTTP=200
+2026-12-27 02:59:19 | DEBUG | Play API application status title=Ramyaa [Hindi][CAM] code=0 message=ok
+2026-12-27 02:59:19 | INFO | Stream inventory title=Ramyaa [Hindi][CAM] streams=1 dash=0 hasResource=True apiVipLocked=False maxResolution=10000
+2026-12-27 02:59:19 | INFO |   Stream candidate title=Ramyaa [Hindi][CAM] format=MP4 resolution= url_present=True vipLocked=False fields=codecName,duration,format,id,resolutions,signCookie,signHeaderKey,size,url,vipLocked
+2026-12-27 02:59:19 | WARNING | No usable unlocked stream for Ramyaa [Hindi][CAM]. API hasResource=True vipLocked=False. Locked/empty URLs are not treated as playable.
+2026-12-27 02:59:19 | WARNING | No available stream; keeping existing record unchanged: Ramyaa [Hindi][CAM]
+2026-12-27 02:59:19 | INFO | Movie: Kissa Court Kachahari Ka [Hindi][CAM] | id=7821097296506279240 | action=refresh
+2026-12-27 02:59:19 | DEBUG | Player page title=Kissa Court Kachahari Ka [Hindi][CAM] HTTP=200
+2026-12-27 02:59:20 | INFO | Play API title=Kissa Court Kachahari Ka [Hindi][CAM] HTTP=200
+2026-12-27 02:59:20 | DEBUG | Play API application status title=Kissa Court Kachahari Ka [Hindi][CAM] code=0 message=ok
+2026-12-27 02:59:20 | INFO | Stream inventory title=Kissa Court Kachahari Ka [Hindi][CAM] streams=1 dash=0 hasResource=True apiVipLocked=False maxResolution=10000
+2026-12-27 02:59:20 | INFO |   Stream candidate title=Kissa Court Kachahari Ka [Hindi][CAM] format=MP4 resolution= url_present=True vipLocked=False fields=codecName,duration,format,id,resolutions,signCookie,signHeaderKey,size,url,vipLocked
+2026-12-27 02:59:20 | WARNING | No usable unlocked stream for Kissa Court Kachahari Ka [Hindi][CAM]. API hasResource=True vipLocked=False. Locked/empty URLs are not treated as playable.
+2026-12-27 02:59:20 | WARNING | No available stream; keeping existing record unchanged: Kissa Court Kachahari Ka [Hindi][CAM]
+2026-12-27 02:59:20 | INFO | Movie: Na Jaane Kaun Aa Gaya [Hindi][CAM] | id=3927830079723685016 | action=refresh
+2026-12-27 02:59:20 | DEBUG | Player page title=Na Jaane Kaun Aa Gaya [Hindi][CAM] HTTP=200
+2026-12-27 02:59:20 | INFO | Play API title=Na Jaane Kaun Aa Gaya [Hindi][CAM] HTTP=200
+2026-12-27 02:59:20 | DEBUG | Play API application status title=Na Jaane Kaun Aa Gaya [Hindi][CAM] code=0 message=ok
+2026-12-27 02:59:20 | INFO | Stream inventory title=Na Jaane Kaun Aa Gaya [Hindi][CAM] streams=1 dash=0 hasResource=True apiVipLocked=False maxResolution=10000
+2026-12-27 02:59:20 | INFO |   Stream candidate title=Na Jaane Kaun Aa Gaya [Hindi][CAM] format=MP4 resolution= url_present=True vipLocked=False fields=codecName,duration,format,id,resolutions,signCookie,signHeaderKey,size,url,vipLocked
+2026-12-27 02:59:20 | WARNING | No usable unlocked stream for Na Jaane Kaun Aa Gaya [Hindi][CAM]. API hasResource=True vipLocked=False. Locked/empty URLs are not treated as playable.
+2026-12-27 02:59:20 | WARNING | No available stream; keeping existing record unchanged: Na Jaane Kaun Aa Gaya [Hindi][CAM]
+2026-12-27 02:59:20 | INFO | Saved 42 records to /home/runner/work/traandaa/traandaa/trending.json
+2026-12-27 02:59:21 | INFO | Fetching ranking page 3
+2026-12-27 02:59:21 | INFO | Ranking API page=3 HTTP=200 final_url=https://h5-api.aoneroom.com/wefeed-h5api-bff/ranking-list/content
+2026-12-27 02:59:21 | INFO | Page 3 returned 7 items.
+2026-12-27 02:59:21 | INFO | Movie: Tighee [Hindi][CAM] | id=6102696137100511576 | action=refresh
+2026-12-27 02:59:21 | DEBUG | Player page title=Tighee [Hindi][CAM] HTTP=200
+2026-12-27 02:59:21 | INFO | Play API title=Tighee [Hindi][CAM] HTTP=200
+2026-12-27 02:59:21 | DEBUG | Play API application status title=Tighee [Hindi][CAM] code=0 message=ok
+2026-12-27 02:59:21 | INFO | Stream inventory title=Tighee [Hindi][CAM] streams=1 dash=0 hasResource=True apiVipLocked=False maxResolution=10000
+2026-12-27 02:59:21 | INFO |   Stream candidate title=Tighee [Hindi][CAM] format=MP4 resolution= url_present=True vipLocked=False fields=codecName,duration,format,id,resolutions,signCookie,signHeaderKey,size,url,vipLocked
+2026-12-27 02:59:21 | WARNING | No usable unlocked stream for Tighee [Hindi][CAM]. API hasResource=True vipLocked=False. Locked/empty URLs are not treated as playable.
+2026-12-27 02:59:21 | WARNING | No available stream; keeping existing record unchanged: Tighee [Hindi][CAM]
+2026-12-27 02:59:21 | INFO | Movie: Charak – Fair of Faith [Hindi][CAM] | id=7801679680641583904 | action=refresh
+2026-12-27 02:59:21 | DEBUG | Player page title=Charak – Fair of Faith [Hindi][CAM] HTTP=200
+2026-12-27 02:59:22 | INFO | Play API title=Charak – Fair of Faith [Hindi][CAM] HTTP=200
+2026-12-27 02:59:22 | DEBUG | Play API application status title=Charak – Fair of Faith [Hindi][CAM] code=0 message=ok
+2026-12-27 02:59:22 | INFO | Stream inventory title=Charak – Fair of Faith [Hindi][CAM] streams=1 dash=0 hasResource=True apiVipLocked=False maxResolution=10000
+2026-12-27 02:59:22 | INFO |   Stream candidate title=Charak – Fair of Faith [Hindi][CAM] format=MP4 resolution= url_present=True vipLocked=False fields=codecName,duration,format,id,resolutions,signCookie,signHeaderKey,size,url,vipLocked
+2026-12-27 02:59:22 | WARNING | No usable unlocked stream for Charak – Fair of Faith [Hindi][CAM]. API hasResource=True vipLocked=False. Locked/empty URLs are not treated as playable.
+2026-12-27 02:59:22 | WARNING | No available stream; keeping existing record unchanged: Charak – Fair of Faith [Hindi][CAM]
+2026-12-27 02:59:22 | INFO | Movie: Aazhi [Hindi][CAM] | id=5279949899776280312 | action=refresh
+2026-12-27 02:59:22 | DEBUG | Player page title=Aazhi [Hindi][CAM] HTTP=200
+2026-12-27 02:59:22 | INFO | Play API title=Aazhi [Hindi][CAM] HTTP=200
+2026-12-27 02:59:22 | DEBUG | Play API application status title=Aazhi [Hindi][CAM] code=0 message=ok
+2026-12-27 02:59:22 | INFO | Stream inventory title=Aazhi [Hindi][CAM] streams=1 dash=0 hasResource=True apiVipLocked=False maxResolution=10000
+2026-12-27 02:59:22 | INFO |   Stream candidate title=Aazhi [Hindi][CAM] format=MP4 resolution= url_present=True vipLocked=False fields=codecName,duration,format,id,resolutions,signCookie,signHeaderKey,size,url,vipLocked
+2026-12-27 02:59:22 | WARNING | No usable unlocked stream for Aazhi [Hindi][CAM]. API hasResource=True vipLocked=False. Locked/empty URLs are not treated as playable.
+2026-12-27 02:59:22 | WARNING | No available stream; keeping existing record unchanged: Aazhi [Hindi][CAM]
+2026-12-27 02:59:22 | INFO | Movie: My Dear Dolly [Hindi][CAM] | id=5803865197546720216 | action=refresh
+2026-12-27 02:59:22 | DEBUG | Player page title=My Dear Dolly [Hindi][CAM] HTTP=200
+2026-12-27 02:59:22 | INFO | Play API title=My Dear Dolly [Hindi][CAM] HTTP=200
+2026-12-27 02:59:22 | DEBUG | Play API application status title=My Dear Dolly [Hindi][CAM] code=0 message=ok
+2026-12-27 02:59:22 | INFO | Stream inventory title=My Dear Dolly [Hindi][CAM] streams=1 dash=0 hasResource=True apiVipLocked=False maxResolution=10000
+2026-12-27 02:59:22 | INFO |   Stream candidate title=My Dear Dolly [Hindi][CAM] format=MP4 resolution= url_present=True vipLocked=False fields=codecName,duration,format,id,resolutions,signCookie,signHeaderKey,size,url,vipLocked
+2026-12-27 02:59:22 | WARNING | No usable unlocked stream for My Dear Dolly [Hindi][CAM]. API hasResource=True vipLocked=False. Locked/empty URLs are not treated as playable.
+2026-12-27 02:59:22 | WARNING | No available stream; keeping existing record unchanged: My Dear Dolly [Hindi][CAM]
+2026-12-27 02:59:22 | INFO | Movie: Mayasabha [Hindi][CAM] | id=1769106931806784208 | action=refresh
+2026-12-27 02:59:22 | DEBUG | Player page title=Mayasabha [Hindi][CAM] HTTP=200
+2026-12-27 02:59:22 | INFO | Play API title=Mayasabha [Hindi][CAM] HTTP=200
+2026-12-27 02:59:22 | DEBUG | Play API application status title=Mayasabha [Hindi][CAM] code=0 message=ok
+2026-12-27 02:59:22 | INFO | Stream inventory title=Mayasabha [Hindi][CAM] streams=1 dash=0 hasResource=True apiVipLocked=False maxResolution=10000
+2026-12-27 02:59:22 | INFO |   Stream candidate title=Mayasabha [Hindi][CAM] format=MP4 resolution= url_present=True vipLocked=False fields=codecName,duration,format,id,resolutions,signCookie,signHeaderKey,size,url,vipLocked
+2026-12-27 02:59:22 | WARNING | No usable unlocked stream for Mayasabha [Hindi][CAM]. API hasResource=True vipLocked=False. Locked/empty URLs are not treated as playable.
+2026-12-27 02:59:22 | WARNING | No available stream; keeping existing record unchanged: Mayasabha [Hindi][CAM]
+2026-12-27 02:59:22 | INFO | Movie: Bihu attack [Hindi][CAM] | id=1811163857159702352 | action=refresh
+2026-12-27 02:59:22 | DEBUG | Player page title=Bihu attack [Hindi][CAM] HTTP=200
+2026-12-27 02:59:23 | INFO | Play API title=Bihu attack [Hindi][CAM] HTTP=200
+2026-12-27 02:59:23 | DEBUG | Play API application status title=Bihu attack [Hindi][CAM] code=0 message=ok
+2026-12-27 02:59:23 | INFO | Stream inventory title=Bihu attack [Hindi][CAM] streams=1 dash=0 hasResource=True apiVipLocked=False maxResolution=10000
+2026-12-27 02:59:23 | INFO |   Stream candidate title=Bihu attack [Hindi][CAM] format=MP4 resolution= url_present=True vipLocked=False fields=codecName,duration,format,id,resolutions,signCookie,signHeaderKey,size,url,vipLocked
+2026-12-27 02:59:23 | WARNING | No usable unlocked stream for Bihu attack [Hindi][CAM]. API hasResource=True vipLocked=False. Locked/empty URLs are not treated as playable.
+2026-12-27 02:59:23 | WARNING | No available stream; keeping existing record unchanged: Bihu attack [Hindi][CAM]
+2026-12-27 02:59:23 | INFO | Movie: Azad Bharath [Hindi][CAM] | id=3285896094340778496 | action=refresh
+2026-12-27 02:59:23 | DEBUG | Player page title=Azad Bharath [Hindi][CAM] HTTP=200
+2026-12-27 02:59:23 | INFO | Play API title=Azad Bharath [Hindi][CAM] HTTP=200
+2026-12-27 02:59:23 | DEBUG | Play API application status title=Azad Bharath [Hindi][CAM] code=0 message=ok
+2026-12-27 02:59:23 | INFO | Stream inventory title=Azad Bharath [Hindi][CAM] streams=1 dash=0 hasResource=True apiVipLocked=False maxResolution=10000
+2026-12-27 02:59:23 | INFO |   Stream candidate title=Azad Bharath [Hindi][CAM] format=MP4 resolution= url_present=True vipLocked=False fields=codecName,duration,format,id,resolutions,signCookie,signHeaderKey,size,url,vipLocked
+2026-12-27 02:59:23 | WARNING | No usable unlocked stream for Azad Bharath [Hindi][CAM]. API hasResource=True vipLocked=False. Locked/empty URLs are not treated as playable.
+2026-12-27 02:59:23 | WARNING | No available stream; keeping existing record unchanged: Azad Bharath [Hindi][CAM]
+2026-12-27 02:59:23 | INFO | Saved 42 records to /home/runner/work/traandaa/traandaa/trending.json
+2026-12-27 02:59:24 | INFO | Fetching ranking page 4
+2026-12-27 02:59:24 | INFO | Ranking API page=4 HTTP=200 final_url=https://h5-api.aoneroom.com/wefeed-h5api-bff/ranking-list/content
+2026-12-27 02:59:24 | INFO | No ranking items returned; finished.
+2026-12-27 02:59:24 | INFO | Finished. Stats={"seen": 38, "saved": 0, "no_stream": 38, "skipped_series": 0, "errors": 0} | output=/home/runner/work/traandaa/traandaa/trending.json | log=/home/runner/work/traandaa/traandaa/scraper_debug.log
