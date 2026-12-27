@@ -1,667 +1,1064 @@
-#!/usr/bin/env python3
-# MovieBoxWatch Trending Scraper
-# Diagnostics are written to both the terminal (GitHub Actions logs) and scraper_debug.log.
-# This script only selects streams that the API marks as available and non-VIP-locked.
-
-import json
-import logging
-import os
-import re
-import sys
-import time
-import traceback
-from pathlib import Path
-from urllib.parse import unquote
 
 import requests
-from requests.adapters import HTTPAdapter
-from urllib3.util.retry import Retry
+import json
+import time
+import re
+import os
+from urllib.parse import unquote
 
-
-BASE_DIR = Path(__file__).resolve().parent
-LOG_FILE = BASE_DIR / "scraper_debug.log"
-OUTPUT_DIR = BASE_DIR
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
 CONFIG = {
-    "base_domain": "https://movieboxwatch.com",
-    "api_domain": "https://h5-api.aoneroom.com",
-    # Optional: set MOVIEBOX_JWT as an environment variable.
-    # Never commit a real token/cookie to GitHub.
-    "jwt_token": os.getenv("MOVIEBOX_JWT", ""),
-    "ranking_id": "5692654647815587592",
-    "ranking_path": "/ranking-list/yfPrzpXpwM6",
-    "start_page": 1,
-    "per_page": 20,
-    "delay_seconds": 0.8,
-    "cooldown_every_pages": 10,
-    "cooldown_seconds": 8,
-    "output_file": OUTPUT_DIR / "trending.json",
-    "timeout": 25,
+    'base_domain': 'https://movieboxwatch.com',
+    'api_domain': 'https://h5-api.aoneroom.com',
+    'play_api_domain': 'https://api.tollyboxbd.fun',
+    'jwt_token': '',
+    'start_page': 1,
+    'per_page': 20,
+    'delay_ms': 800,
+    'cooldown_every_pages': 10,
+    'cooldown_seconds': 8,
+
+    'ranking_lists': [
+        {
+            'id': '5692654647815587592',
+            'category': 'Trending',
+            'output_file': os.path.join(BASE_DIR, 'trending.json')
+        },
+        {
+            'id': '3343007159239034280',
+            'category': 'TOP Movies',
+            'output_file': os.path.join(BASE_DIR, 'top_movies.json')
+        },
+        {
+            'id': '6144409817256968824',
+            'category': 'New Bengali',
+            'output_file': os.path.join(BASE_DIR, 'new_bengali.json')
+        },
+        {
+            'id': '3926022815467587728',
+            'category': 'Fantastic Adventure Journey',
+            'output_file': os.path.join(BASE_DIR, 'fantastic_adventure_journey.json')
+        },
+        {
+            'id': '4635476890789234888',
+            'category': 'One-Person Army Action',
+            'output_file': os.path.join(BASE_DIR, 'one_person_army_action.json')
+        },
+        {
+            'id': '7980544539113259704',
+            'category': 'Indian Comedy Movies',
+            'output_file': os.path.join(BASE_DIR, 'indian_comedy_movies.json')
+        },
+        {
+            'id': '79489258091955560',
+            'category': 'Adventure Unfolded',
+            'output_file': os.path.join(BASE_DIR, 'adventure_unfolded.json')
+        },
+        {
+            'id': '3599860175605233504',
+            'category': 'Indian Horror Movies',
+            'output_file': os.path.join(BASE_DIR, 'indian_horror_movies.json')
+        },
+        {
+            'id': '5944287463219888688',
+            'category': 'Horror Meets Humor',
+            'output_file': os.path.join(BASE_DIR, 'horror_meets_humor.json')
+        },
+        {
+            'id': '3131393992252948904',
+            'category': 'Thrills and Crimes',
+            'output_file': os.path.join(BASE_DIR, 'thrills_and_crimes.json')
+        },
+        {
+            'id': '896410179733012848',
+            'category': 'Super Hero',
+            'output_file': os.path.join(BASE_DIR, 'super_hero.json')
+        },
+        {
+            'id': '8001493900840125768',
+            'category': 'Sci-Fi Future',
+            'output_file': os.path.join(BASE_DIR, 'sci_fi_future.json')
+        },
+        {
+            'id': '8151385393116628944',
+            'category': 'Bollywood Love Stories',
+            'output_file': os.path.join(BASE_DIR, 'bollywood_love_stories.json')
+        }
+    ]
 }
 
-RANKING_API = CONFIG["api_domain"].rstrip("/") + "/wefeed-h5api-bff/ranking-list/content"
-PLAY_API = CONFIG["base_domain"].rstrip("/") + "/wefeed-h5api-bff/subject/play"
-USER_AGENT = (
-    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-    "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"
+CONFIG['ranking_api'] = (
+    f"{CONFIG['api_domain']}/wefeed-h5api-bff/ranking-list/content"
 )
 
+CONFIG['play_api'] = (
+    f"{CONFIG['play_api_domain']}/api/play"
+)
 
-def setup_logging():
-    logger = logging.getLogger("moviebox_scraper")
-    logger.setLevel(logging.DEBUG)
-    logger.handlers.clear()
-
-    fmt = logging.Formatter(
-        "%(asctime)s | %(levelname)s | %(message)s",
-        datefmt="%Y-%m-%d %H:%M:%S",
-    )
-    console = logging.StreamHandler(sys.stdout)
-    console.setLevel(logging.INFO)
-    console.setFormatter(fmt)
-
-    file_handler = logging.FileHandler(LOG_FILE, encoding="utf-8")
-    file_handler.setLevel(logging.DEBUG)
-    file_handler.setFormatter(fmt)
-
-    logger.addHandler(console)
-    logger.addHandler(file_handler)
-    return logger
+session = requests.Session()
 
 
-log = setup_logging()
+# =========================================================
+# TOKEN AND HEADERS
+# =========================================================
 
-
-def build_session():
-    s = requests.Session()
-    retries = Retry(
-        total=3,
-        connect=3,
-        read=2,
-        backoff_factor=1,
-        status_forcelist=(429, 500, 502, 503, 504),
-        allowed_methods=frozenset(["GET"]),
-    )
-    adapter = HTTPAdapter(max_retries=retries)
-    s.mount("https://", adapter)
-    s.mount("http://", adapter)
-    s.headers.update({"User-Agent": USER_AGENT})
-    return s
-
-
-session = build_session()
-
-
-def clean_token(value):
-    if not value:
+def clean_token(token):
+    if not token:
         return ""
-    return unquote(str(value)).strip().strip('"').strip("'")
+
+    return unquote(str(token)).strip('"').strip("'")
 
 
-def get_token(fallback=""):
-    cookie_token = (
-        session.cookies.get("mb_auth_token")
-        or session.cookies.get("mb_token")
-        or ""
-    )
-    return clean_token(cookie_token or fallback or CONFIG["jwt_token"])
-
-
-def base_headers(referer=""):
-    return {
-        "Accept": "application/json, text/plain, */*",
-        "Accept-Language": "en-US,en;q=0.9,bn;q=0.8",
-        "Origin": CONFIG["base_domain"],
-        "Referer": referer or CONFIG["base_domain"].rstrip("/") + "/",
-        "User-Agent": USER_AGENT,
+def get_stealth_headers(token="", referer=""):
+    headers = {
+        'Accept': 'application/json, text/plain, */*',
+        'Accept-Language': 'en-US,en;q=0.9,bn;q=0.8',
+        'Origin': CONFIG['base_domain'],
+        'Referer': referer if referer else f"{CONFIG['base_domain']}/",
+        'User-Agent': (
+            'Mozilla/5.0 (Windows NT 10.0; Win64; x64) '
+            'AppleWebKit/537.36 (KHTML, like Gecko) '
+            'Chrome/125.0.0.0 Safari/537.36'
+        ),
+        'sec-ch-ua': (
+            '"Google Chrome";v="125", "Chromium";v="125", '
+            '"Not.A/Brand";v="24"'
+        ),
+        'sec-ch-ua-mobile': '?0',
+        'sec-ch-ua-platform': '"Windows"'
     }
 
-
-def auth_headers(token="", referer=""):
-    headers = base_headers(referer)
     if token:
-        headers["Authorization"] = "Bearer " + clean_token(token)
+        headers['Authorization'] = f"Bearer {clean_token(token)}"
+
     return headers
 
 
-def safe_error_body(response, limit=350):
-    """Return a short response excerpt without printing credentials or signed URLs."""
-    try:
-        body = response.text[:2000]
-        body = re.sub(r"(?i)(authorization|cookie|token|signcookie)\\s*[:=]\\s*[^,\\s]+",
-                      r"\\1=[REDACTED]", body)
-        body = re.sub(r"https?://[^\\s\"']+", "[URL_REDACTED]", body)
-        return body[:limit].replace("\\n", " ")
-    except Exception:
-        return "<response body unavailable>"
-
-
-def fetch_initial_token():
+def fetch_initial_token_and_cookie():
     url = (
-        CONFIG["base_domain"].rstrip("/")
-        + CONFIG["ranking_path"]
-        + "?id="
-        + CONFIG["ranking_id"]
+        f"{CONFIG['base_domain']}/ranking-list/"
+        f"yfPrzpXpwM6?id=5692654647815587592"
     )
-    log.info("Opening ranking page to initialize session.")
+
+    headers = get_stealth_headers()
+
     try:
-        response = session.get(
-            url, headers=base_headers(), timeout=CONFIG["timeout"]
+        session.get(
+            url,
+            headers=headers,
+            timeout=15
         )
-        log.info("Initial page HTTP status: %s", response.status_code)
-        token = get_token()
-        log.info("Session token cookie present: %s", bool(token))
-        return token
-    except requests.RequestException as exc:
-        log.exception("Initial page request failed: %s", exc)
+
+        token = (
+            session.cookies.get('mb_auth_token')
+            or session.cookies.get('mb_token')
+            or ""
+        )
+
+        return clean_token(token)
+
+    except Exception as e:
+        print(f"Error fetching initial token: {e}")
         return ""
 
 
-def request_ranking_page(ranking_id, page):
-    params = {
-        "id": ranking_id,
-        "page": page,
-        "perPage": CONFIG["per_page"],
-    }
-    referer = (
-        CONFIG["base_domain"].rstrip("/")
-        + CONFIG["ranking_path"]
-        + "?id="
-        + ranking_id
-    )
-    token = get_token()
-    try:
-        response = session.get(
-            RANKING_API,
-            params=params,
-            headers=auth_headers(token, referer),
-            timeout=CONFIG["timeout"],
-        )
-        log.info(
-            "Ranking API page=%s HTTP=%s final_url=%s",
-            page, response.status_code, response.url.split("?")[0],
-        )
-        if response.status_code != 200:
-            log.error("Ranking API error body: %s", safe_error_body(response))
-            return None
-        try:
-            payload = response.json()
-        except ValueError:
-            log.exception("Ranking API returned invalid JSON.")
-            log.debug("Ranking response excerpt: %s", safe_error_body(response))
-            return None
-
-        if not isinstance(payload, dict):
-            log.error("Unexpected ranking response type: %s", type(payload).__name__)
-            return None
-        if payload.get("code") not in (None, 0, "0"):
-            log.error(
-                "Ranking API application error: code=%s message=%s",
-                payload.get("code"), payload.get("message"),
-            )
-        return payload
-    except requests.RequestException as exc:
-        log.exception("Ranking request failed (page %s): %s", page, exc)
-        return None
-
-
-def extract_trailer_url(value):
-    if isinstance(value, str):
-        return value if value.startswith("http") else ""
-    if isinstance(value, dict):
-        video_address = value.get("videoAddress")
-        if isinstance(video_address, dict) and video_address.get("url"):
-            return video_address["url"]
-        return value.get("url") or value.get("videoUrl") or ""
-    return ""
-
+# =========================================================
+# TRAILER FILTER
+# =========================================================
 
 def is_trailer_url(url, known_trailer=""):
     if not url:
         return True
-    if "macdn.aoneroom.com/other/" in url.lower():
+
+    lower_url = url.lower()
+
+    # Never use this CDN path as a real movie stream.
+    if "macdn.aoneroom.com/other/" in lower_url:
         return True
-    if known_trailer and url.split("?")[0] == known_trailer.split("?")[0]:
-        return True
+
+    # Do not use the known trailer as the movie stream.
+    if known_trailer:
+        if url.split('?')[0] == known_trailer.split('?')[0]:
+            return True
+
     return False
 
 
-def fetch_movie_stream(movie_id, title, season, episode, detail_path,
-                       known_trailer="", fallback_token=""):
-    if not detail_path:
-        detail_path = re.sub(r"[^A-Za-z0-9-]+", "-", title).strip("-").lower()
-    if not detail_path:
-        log.warning("No detailPath for movie id=%s title=%s", movie_id, title)
-        return None
+# =========================================================
+# RANKING API
+# =========================================================
 
-    detail_url = (
-        f"{CONFIG['base_domain'].rstrip('/')}/movies/{detail_path}"
-        f"?id={movie_id}&type=/movie/detail&detailSe={season}&detailEp={episode}&lang=en"
+def request_ranking_api(ranking_id, page):
+
+    url = (
+        f"{CONFIG['ranking_api']}?"
+        f"id={ranking_id}&"
+        f"page={page}&"
+        f"perPage={CONFIG['per_page']}"
     )
-    try:
-        page_response = session.get(
-            detail_url,
-            headers={
-                "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
-                "Referer": CONFIG["base_domain"].rstrip("/") + "/",
-                "User-Agent": USER_AGENT,
-            },
-            timeout=CONFIG["timeout"],
-        )
-        log.debug(
-            "Player page title=%s HTTP=%s",
-            title, page_response.status_code,
-        )
-    except requests.RequestException as exc:
-        log.warning("Player page request failed for %s: %s", title, exc)
 
-    token = get_token(fallback_token)
-    params = {
-        "subjectId": str(movie_id),
-        "se": season,
-        "ep": episode,
-        "detailPath": detail_path,
-        "streamSignType": 1,
-        "supportCodecs[h264]": 1,
-    }
-    headers = auth_headers(token, detail_url)
-    headers.update({
-        "Accept": "application/json",
-        "x-client-info": '{"timezone":"Asia/Dhaka"}',
-        "x-fetc-url": "h5sec",
-        "x-fetch-thief": "everyday",
-        "x-no-high-risk-restrict": "1",
-        "x-request-lang": "en",
-        "x-vip-restrict": "1",
-    })
+    referer = (
+        f"{CONFIG['base_domain']}/ranking-list/"
+        f"yfPrzpXpwM6?id={ranking_id}"
+    )
+
+    headers = get_stealth_headers(
+        CONFIG['jwt_token'],
+        referer
+    )
 
     try:
         response = session.get(
-            PLAY_API,
-            params=params,
+            url,
             headers=headers,
-            timeout=CONFIG["timeout"],
+            timeout=20
         )
-        log.info(
-            "Play API title=%s HTTP=%s",
-            title, response.status_code,
+
+        if response.status_code == 200:
+            return response.json()
+
+        print(
+            f"[HTTP {response.status_code}] "
+            f"Failed to fetch page {page} for ID {ranking_id}"
         )
+
+    except Exception as e:
+        print(f"Error requesting ranking API: {e}")
+
+    return None
+
+
+# =========================================================
+# NEW TOLLYBOX PLAY API
+# =========================================================
+
+def fetch_movie_stream_exact(
+    movie_id,
+    title,
+    se,
+    ep,
+    fallback_token,
+    detail_path,
+    known_trailer=""
+):
+
+    if not detail_path:
+        detail_path = (
+            re.sub(r'[^A-Za-z0-9-]+', '-', title)
+            .strip('-')
+            .lower() or "detail"
+        )
+
+    params = {
+        'id': str(movie_id),
+        'detailPath': detail_path,
+        'se': se,
+        'ep': ep,
+        'format': ''
+    }
+
+    api_headers = {
+        'Accept': 'application/json',
+        'Accept-Language': 'en-US,en;q=0.9',
+        'Referer': f"{CONFIG['base_domain']}/",
+        'Origin': CONFIG['base_domain'],
+        'User-Agent': (
+            'Mozilla/5.0 (Windows NT 10.0; Win64; x64) '
+            'AppleWebKit/537.36 (KHTML, like Gecko) '
+            'Chrome/161.0.8219.4 Safari/537.36'
+        )
+    }
+
+    try:
+        response = session.get(
+            CONFIG['play_api'],
+            params=params,
+            headers=api_headers,
+            timeout=30
+        )
+
         if response.status_code != 200:
-            log.error(
-                "Play API HTTP failure for %s: %s",
-                title, safe_error_body(response),
+            print(
+                f"[Play API HTTP {response.status_code}] "
+                f"{response.text[:150]}"
             )
             return None
 
-        try:
-            payload = response.json()
-        except ValueError:
-            log.exception("Play API returned invalid JSON for %s", title)
-            log.debug("Play API response excerpt: %s", safe_error_body(response))
-            return None
+        data = response.json()
 
-        if not isinstance(payload, dict):
-            log.error("Unexpected Play API JSON type for %s: %s",
-                      title, type(payload).__name__)
-            return None
-
-        log.debug(
-            "Play API application status title=%s code=%s message=%s",
-            title, payload.get("code"), payload.get("message"),
-        )
-        data = payload.get("data")
         if not isinstance(data, dict):
-            log.error(
-                "Play API has no data object for %s (code=%s message=%s)",
-                title, payload.get("code"), payload.get("message"),
-            )
+            print("[Invalid Play API response]")
             return None
 
-        streams = data.get("streams") or []
-        dash = data.get("dash") or []
-        log.info(
-            "Stream inventory title=%s streams=%d dash=%d hasResource=%s "
-            "apiVipLocked=%s maxResolution=%s",
-            title,
-            len(streams) if isinstance(streams, list) else -1,
-            len(dash) if isinstance(dash, list) else -1,
-            data.get("hasResource"),
-            data.get("vipLocked"),
-            (data.get("playConfig") or {}).get("maxResolution")
-            if isinstance(data.get("playConfig"), dict) else "unknown",
-        )
+        if data.get('isDecoy') is True:
+            print("[Decoy result - skipped]")
+            return None
 
-        # Select any API-provided, non-empty and unlocked MP4 URL.
-        # Some API responses omit/rename the resolution field; that must not
-        # cause an otherwise valid playable URL to be discarded.
-        available_mp4 = []
-        if isinstance(streams, list):
-            for item in streams:
-                if not isinstance(item, dict):
-                    continue
-                resolution_value = (
-                    item.get("resolutions") or item.get("resolution")
-                    or item.get("quality") or ""
-                )
-                resolution = str(resolution_value).strip()
-                url = item.get("url") or ""
-                locked = bool(item.get("vipLocked", False))
-                format_name = str(item.get("format") or "MP4").upper()
-                log.info(
-                    "  Stream candidate title=%s format=%s resolution=%s "
-                    "url_present=%s vipLocked=%s fields=%s",
-                    title, format_name, resolution, bool(url), locked,
-                    ",".join(sorted(item.keys())),
-                )
-                if locked or not url or is_trailer_url(url, known_trailer):
-                    continue
-                if format_name != "MP4":
-                    continue
-                # Missing/non-numeric resolution is allowed; numeric entries
-                # are preferred when choosing among multiple available MP4s.
-                score_match = re.search(r"\d+", resolution)
-                score = int(score_match.group()) if score_match else 0
-                available_mp4.append((score, item, resolution))
+        qualities = data.get('allQualities') or []
 
-        if available_mp4:
-            _, best, resolution = max(available_mp4, key=lambda pair: pair[0])
-            quality = f"{resolution}P" if resolution.isdigit() else "Unknown"
-            log.info("Selected available MP4 title=%s quality=%s", title, quality)
+        if not isinstance(qualities, list):
+            qualities = []
+
+        def valid_stream_url(url):
+            if not isinstance(url, str) or not url:
+                return False
+
+            if not url.startswith('https://'):
+                return False
+
+            if is_trailer_url(url, known_trailer):
+                return False
+
+            return True
+
+        def get_resolution_number(resolution):
+            match = re.search(r'(\d+)', str(resolution or ''))
+
+            if match:
+                return int(match.group(1))
+
+            return 0
+
+        def is_playable(item):
+            cdn_check = item.get('cdnCheck') or {}
+
+            return (
+                isinstance(cdn_check, dict)
+                and cdn_check.get('playable') is True
+            )
+
+        # -------------------------------------------------
+        # FIND ALL PLAYABLE MP4
+        # -------------------------------------------------
+
+        mp4_list = []
+
+        for item in qualities:
+
+            if not isinstance(item, dict):
+                continue
+
+            if str(item.get('streamType', '')).lower() != 'mp4':
+                continue
+
+            if item.get('vipLocked') is True:
+                continue
+
+            url = item.get('url', '')
+
+            if not valid_stream_url(url):
+                continue
+
+            if not is_playable(item):
+                continue
+
+            resolution_number = get_resolution_number(
+                item.get('resolution')
+            )
+
+            mp4_list.append((resolution_number, item))
+
+        # -------------------------------------------------
+        # SELECT HIGHEST QUALITY MP4
+        # -------------------------------------------------
+
+        if mp4_list:
+
+            mp4_list.sort(
+                key=lambda x: x[0],
+                reverse=True
+            )
+
+            best = mp4_list[0][1]
+
+            stream_headers = dict(
+                data.get('headers') or {}
+            )
+
+            cookie_value = best.get('cookie', '')
+
+            print(
+                f"[MP4 {best.get('resolution', 'HD')}]",
+                end="",
+                flush=True
+            )
+
             return {
-                "url": best["url"],
-                "quality": quality,
-                "streamType": "mp4",
-                "signCookie": best.get("signCookie", ""),
+                'url': best['url'],
+                'quality': best.get('resolution', 'HD'),
+                'streamType': 'mp4',
+                'signCookie': cookie_value,
+                'headers': stream_headers
             }
 
-        # Do not use DASH entries marked VIP-locked.
-        if isinstance(dash, list):
-            for item in dash:
-                if not isinstance(item, dict):
-                    continue
-                locked = bool(item.get("vipLocked", False))
-                has_url = bool(item.get("url"))
-                log.info(
-                    "  DASH candidate title=%s url_present=%s vipLocked=%s",
-                    title, has_url, locked,
-                )
-                if not locked and has_url and not is_trailer_url(item["url"], known_trailer):
-                    log.info("Selected available DASH stream for %s", title)
-                    return {
-                        "url": item["url"],
-                        "quality": str(item.get("resolutions") or "DASH"),
-                        "streamType": "dash",
-                        "signCookie": item.get("signCookie", ""),
-                    }
+        # -------------------------------------------------
+        # FALLBACK TO PLAYABLE DASH
+        # -------------------------------------------------
 
-        log.warning(
-            "No usable unlocked stream for %s. API hasResource=%s vipLocked=%s. "
-            "Locked/empty URLs are not treated as playable.",
-            title, data.get("hasResource"), data.get("vipLocked"),
+        dash_list = []
+
+        for item in qualities:
+
+            if not isinstance(item, dict):
+                continue
+
+            if str(item.get('streamType', '')).lower() != 'dash':
+                continue
+
+            if item.get('vipLocked') is True:
+                continue
+
+            url = item.get('url', '')
+
+            if not valid_stream_url(url):
+                continue
+
+            if not is_playable(item):
+                continue
+
+            resolution_number = get_resolution_number(
+                item.get('resolution')
+            )
+
+            dash_list.append((resolution_number, item))
+
+        if dash_list:
+
+            dash_list.sort(
+                key=lambda x: x[0],
+                reverse=True
+            )
+
+            best = dash_list[0][1]
+
+            stream_headers = dict(
+                data.get('headers') or {}
+            )
+
+            auth_name = best.get('signHeaderKey', '')
+            auth_value = best.get('cookie', '')
+
+            if auth_name and auth_value:
+                stream_headers[auth_name] = auth_value
+
+            print(
+                f"[DASH {best.get('resolution', 'HD')}]",
+                end="",
+                flush=True
+            )
+
+            return {
+                'url': best['url'],
+                'quality': best.get('resolution', 'HD'),
+                'streamType': 'dash',
+                'signCookie': auth_value,
+                'headers': stream_headers
+            }
+
+        print("[No playable MP4/DASH]", end="", flush=True)
+        return None
+
+    except Exception as e:
+        print(f"[Play API Exception: {e}]", end="", flush=True)
+        return None
+
+
+# =========================================================
+# TRAILER EXTRACTION
+# =========================================================
+
+def extract_trailer_url(trailer_data):
+
+    if not trailer_data:
+        return ""
+
+    if isinstance(trailer_data, str):
+        if trailer_data.startswith('http'):
+            return trailer_data
+
+    if isinstance(trailer_data, dict):
+
+        if (
+            isinstance(trailer_data.get('videoAddress'), dict)
+            and trailer_data['videoAddress'].get('url')
+        ):
+            return trailer_data['videoAddress']['url']
+
+        return (
+            trailer_data.get('url')
+            or trailer_data.get('videoUrl')
+            or ""
         )
-        return None
 
-    except requests.RequestException as exc:
-        log.exception("Play API request failed for %s: %s", title, exc)
-        return None
-    except Exception:
-        log.error("Unexpected stream parsing error for %s:\n%s",
-                  title, traceback.format_exc())
-        return None
+    return ""
 
 
-def safe_int(value, default=0):
-    try:
-        return int(value)
-    except (TypeError, ValueError):
-        return default
+# =========================================================
+# JSON FORMAT
+# =========================================================
 
+def format_to_desired_json(movie, stream_info, category_name):
 
-def format_movie(movie, stream_info, category):
-    release_date = str(movie.get("releaseDate") or movie.get("year") or "")
-    year_match = re.search(r"(\d{4})", release_date)
-    year = year_match.group(1) if year_match else ""
-
-    raw_title = str(movie.get("title") or movie.get("name") or "Unknown")
-    clean_title = re.sub(r"\s+", " ", raw_title).strip()
-    title = f"{clean_title} ({year})" if year and f"({year})" not in clean_title else clean_title
-
-    raw_genres = movie.get("genre") or movie.get("genres") or movie.get("categories") or ["Unknown"]
-    if isinstance(raw_genres, str):
-        raw_genres = raw_genres.split(",")
-    if not isinstance(raw_genres, list):
-        raw_genres = ["Unknown"]
-    genres = [str(g).strip() for g in raw_genres if str(g).strip()] or ["Unknown"]
-
-    staff = movie.get("staffList") or []
-    directors = []
-    if isinstance(staff, list):
-        directors = [
-            item.get("name") for item in staff
-            if isinstance(item, dict)
-            and str(item.get("staffType")) == "2"
-            and item.get("name")
-        ]
-    director = ", ".join(directors) if directors else "Unknown"
-
-    cover = movie.get("cover") or ""
-    poster = cover.get("url", "") if isinstance(cover, dict) else (
-        cover if isinstance(cover, str) else ""
+    release_date = str(
+        movie.get('releaseDate')
+        or movie.get('year')
+        or ''
     )
-    stream_url = stream_info["url"]
+
+    year_match = re.search(r'(\d{4})', release_date)
+
+    year = year_match.group(1) if year_match else ''
+
+    raw_title = str(
+        movie.get('title')
+        or movie.get('name')
+        or 'Unknown'
+    )
+
+    clean_title = re.sub(r'\[.*?\]', '', raw_title).strip()
+    clean_title = re.sub(r'\s+', ' ', clean_title)
+
+    title_with_year = (
+        f"{clean_title} ({year})"
+        if year and f"({year})" not in clean_title
+        else clean_title
+    )
+
+    raw_genres = (
+        movie.get('genre')
+        or movie.get('genres')
+        or movie.get('categories')
+        or ["Unknown"]
+    )
+
+    if isinstance(raw_genres, str):
+        raw_genres = raw_genres.split(',')
+
+    genres = [
+        g.strip()
+        for g in raw_genres
+        if isinstance(g, str) and g.strip()
+    ] or ["Unknown"]
+
+    director = 'Unknown'
+
+    staff_list = movie.get('staffList', [])
+
+    if isinstance(staff_list, list) and staff_list:
+
+        directors = [
+            s['name']
+            for s in staff_list
+            if (
+                isinstance(s, dict)
+                and str(s.get('staffType')) == '2'
+                and s.get('name')
+            )
+        ]
+
+        director = (
+            ', '.join(directors)
+            if directors
+            else staff_list[0].get('name', 'Unknown')
+        )
+
+    trailer_url = extract_trailer_url(
+        movie.get('trailer')
+        or movie.get('trailerUrl')
+    )
+
+    storyline = str(
+        movie.get('description')
+        or movie.get('brief')
+        or 'No storyline available.'
+    ).strip()
+
+    cover_data = movie.get('cover', '')
+
+    if isinstance(cover_data, dict):
+        poster_url = cover_data.get('url', '')
+    elif isinstance(cover_data, str):
+        poster_url = cover_data
+    else:
+        poster_url = ''
+
+    stream_url = str(stream_info.get('url', ''))
+
+    stream_headers = dict(
+        stream_info.get('headers') or {}
+    )
+
+    # Preserve the returned authentication cookie/header.
+    stream_headers['cookie'] = str(
+        stream_info.get('signCookie', '')
+    )
 
     return {
-        "id": str(movie.get("subjectId") or movie.get("id") or ""),
-        "title": title,
+        "id": str(
+            movie.get('subjectId')
+            or movie.get('id')
+            or ''
+        ),
+
+        "title": title_with_year,
         "director": director,
         "releaseDate": release_date,
-        "category": category,
+        "category": category_name,
         "genre": genres,
-        "language": str(movie.get("language") or movie.get("corner") or "Unknown"),
-        "imdbRating": str(movie.get("imdbRatingValue") or movie.get("score") or movie.get("rating") or "0.0"),
-        "imdbVotes": safe_int(movie.get("imdbRatingCount") or movie.get("votes")),
-        "storyline": str(movie.get("description") or movie.get("brief") or "No storyline available.").strip(),
-        "posterUrl": poster,
-        "sliderUrl": poster,
+
+        "language": str(
+            movie.get('language')
+            or movie.get('corner')
+            or 'Unknown'
+        ),
+
+        "imdbRating": str(
+            movie.get('imdbRatingValue')
+            or movie.get('score')
+            or movie.get('rating')
+            or '0.0'
+        ),
+
+        "imdbVotes": int(
+            movie.get('imdbRatingCount')
+            or movie.get('votes')
+            or 0
+        ),
+
+        "storyline": storyline,
+
+        "posterUrl": poster_url,
+        "sliderUrl": poster_url,
         "sliderStatus": "on",
+
         "streamUrl": stream_url,
         "downUrl": stream_url,
         "downStatus": "on",
+
         "status": "active",
-        "premium": bool(movie.get("isVip")),
-        "triler": extract_trailer_url(movie.get("trailer") or movie.get("trailerUrl")),
-        "quality": stream_info.get("quality", "unknown"),
-        "resolution": stream_info.get("quality", "unknown"),
-        "streamType": stream_info.get("streamType", "unknown"),
-        "headers": {
-            "referer": CONFIG["base_domain"].rstrip("/") + "/",
-            "origin": CONFIG["base_domain"],
-            "user_agent": USER_AGENT,
-            "cookie": stream_info.get("signCookie", ""),
-            "sec-ch-ua-platform": "Windows",
-            "sec-fetch-dest": "empty",
-            "sec-fetch-mode": "cors",
-            "sec-fetch-site": "cross-site",
-        },
+        "premium": bool(movie.get('isVip')),
+
+        # Trailer remains independent from movie stream.
+        "triler": trailer_url,
+
+        "quality": "HD",
+        "resolution": str(
+            stream_info.get('quality', 'HD')
+        ),
+
+        "streamType": str(
+            stream_info.get('streamType', 'mp4')
+        ),
+
+        "headers": stream_headers
     }
 
 
-def load_existing(path):
-    if not path.exists():
-        return []
-    try:
-        with path.open("r", encoding="utf-8") as file:
-            data = json.load(file)
-        if isinstance(data, list):
-            return data
-        log.warning("Existing output JSON is not a list; starting a new list.")
-    except Exception:
-        log.exception("Could not read existing output JSON; starting a new list.")
-    return []
+# =========================================================
+# UPDATE EXISTING MOVIE
+# =========================================================
+
+def update_existing_movie(movie_data, stream_info):
+
+    stream_url = stream_info['url']
+
+    movie_data['streamUrl'] = stream_url
+    movie_data['downUrl'] = stream_url
+
+    movie_data['resolution'] = stream_info.get(
+        'quality',
+        'HD'
+    )
+
+    movie_data['streamType'] = stream_info.get(
+        'streamType',
+        'mp4'
+    )
+
+    movie_data['headers'] = dict(
+        stream_info.get('headers') or {}
+    )
+
+    movie_data['headers']['cookie'] = str(
+        stream_info.get('signCookie', '')
+    )
+
+    return movie_data
 
 
-def save_json(path, movies):
-    temp_path = path.with_suffix(path.suffix + ".tmp")
-    with temp_path.open("w", encoding="utf-8") as file:
-        json.dump(movies, file, ensure_ascii=False, indent=4)
-    temp_path.replace(path)
-    log.info("Saved %d records to %s", len(movies), path)
+# =========================================================
+# RANKING SCRAPER
+# =========================================================
 
+def scrape_ranking_list(item_config):
 
-def scrape():
-    output_file = Path(CONFIG["output_file"])
-    movies = load_existing(output_file)
-    movie_index = {
-        str(item.get("id")): index
-        for index, item in enumerate(movies)
-        if isinstance(item, dict) and item.get("id")
-    }
-    seen_ids = set()
-    stats = {"seen": 0, "saved": 0, "no_stream": 0, "skipped_series": 0, "errors": 0}
+    ranking_id = item_config['id']
+    category_name = item_config['category']
+    output_file = item_config['output_file']
 
-    log.info("Starting scraper. Output=%s existing_records=%d", output_file, len(movies))
-    token = fetch_initial_token()
-    if token:
-        log.info("Session token found (value intentionally hidden).")
-    else:
-        log.warning(
-            "No session token cookie found. Requests will rely on session cookies "
-            "or MOVIEBOX_JWT if configured."
-        )
+    print("\n====================================================")
+    print(f" Category: {category_name} | ID: {ranking_id}")
+    print(f" Output  : {os.path.basename(output_file)}")
+    print("====================================================", flush=True)
 
-    page = CONFIG["start_page"]
-    pages_in_batch = 0
+    all_movies = []
+    movies_map = {}
+    seen_in_this_run = set()
+
+    # -----------------------------------------------------
+    # LOAD EXISTING JSON
+    # -----------------------------------------------------
+
+    if os.path.exists(output_file):
+
+        try:
+            with open(
+                output_file,
+                'r',
+                encoding='utf-8'
+            ) as f:
+
+                existing = json.load(f)
+
+                if isinstance(existing, list):
+
+                    all_movies = existing
+
+                    for idx, movie in enumerate(all_movies):
+
+                        if movie.get('id'):
+                            movies_map[str(movie['id'])] = idx
+
+            print(
+                f"[INFO] Found {len(all_movies)} existing movies. "
+                "Links will be refreshed.",
+                flush=True
+            )
+
+        except Exception as e:
+            print(f"[WARNING] Could not read existing JSON: {e}")
+
+    page = CONFIG['start_page']
+    pages_scraped_in_batch = 0
+
+    # -----------------------------------------------------
+    # PAGINATION
+    # -----------------------------------------------------
 
     while True:
-        log.info("Fetching ranking page %d", page)
-        response = request_ranking_page(CONFIG["ranking_id"], page)
+
+        print(
+            f"\n[{category_name} - PAGE {page}] "
+            "Fetching ranking list...",
+            flush=True
+        )
+
+        response = request_ranking_api(
+            ranking_id,
+            page
+        )
+
         if not response:
-            log.error("Stopping: ranking API request failed on page %d.", page)
-            stats["errors"] += 1
+            print("[STOP] API Connection issue.", flush=True)
             break
 
-        raw_data = response.get("data") or {}
+        raw_data = response.get('data', {})
+
+        items = []
+
         if isinstance(raw_data, dict):
+
             items = (
-                raw_data.get("subjectList")
-                or raw_data.get("list")
-                or raw_data.get("items")
+                raw_data.get('subjectList')
+                or raw_data.get('list')
+                or raw_data.get('items')
                 or []
             )
+
         elif isinstance(raw_data, list):
             items = raw_data
-        else:
-            items = []
 
-        if not isinstance(items, list) or not items:
-            log.info("No ranking items returned; finished.")
+        if not isinstance(items, list) or len(items) == 0:
+
+            print("[FINISHED] No more movies available!", flush=True)
             break
 
-        log.info("Page %d returned %d items.", page, len(items))
-        processed = 0
+        print(f" -> Found: {len(items)} items.", flush=True)
+
+        processed_this_page = 0
+
+        # -------------------------------------------------
+        # PROCESS MOVIES
+        # -------------------------------------------------
 
         for movie in items:
+
             if not isinstance(movie, dict):
-                log.warning("Skipping malformed ranking item (not an object).")
                 continue
 
-            movie_id = str(movie.get("subjectId") or movie.get("id") or "")
-            title = str(movie.get("title") or movie.get("name") or "Unknown")
-            if not movie_id or movie_id in seen_ids:
-                continue
-
-            subject_type = str(movie.get("subjectType", 1))
-            episode_count = safe_int(
-                movie.get("episodeCount") or movie.get("curEpisode")
-                or movie.get("totalEpisodes") or 1,
-                1,
+            mid = str(
+                movie.get('subjectId')
+                or movie.get('id')
+                or ''
             )
-            if subject_type == "2" and episode_count > 1:
-                log.info("Skipping multi-episode series: %s", title)
-                stats["skipped_series"] += 1
-                seen_ids.add(movie_id)
+
+            title = (
+                movie.get('title')
+                or movie.get('name')
+                or 'Unknown'
+            )
+
+            detail_path = movie.get('detailPath', '')
+
+            if not mid or mid in seen_in_this_run:
                 continue
 
-            seen_ids.add(movie_id)
-            processed += 1
-            stats["seen"] += 1
+            type_val = str(
+                movie.get('subjectType', 1)
+            )
 
-            season = safe_int(movie.get("season"), 0)
-            episode = safe_int(movie.get("curEpisode"), 0)
-            if subject_type == "2":
-                season = season if season > 0 else 1
-                episode = episode if episode > 0 else 1
+            ep_count = int(
+                movie.get('episodeCount')
+                or movie.get('curEpisode')
+                or movie.get('totalEpisodes')
+                or 1
+            )
+
+            # Skip multi-episode series.
+            if type_val == '2' and ep_count > 1:
+
+                print(
+                    f"   SKIP {title} [Multi-Episode Series]",
+                    flush=True
+                )
+
+                continue
+
+            seen_in_this_run.add(mid)
+            processed_this_page += 1
+
+            se = int(movie.get('season', 0) or 0)
+
+            if se <= 0:
+                se = 1 if type_val == '2' else 0
+
+            ep = int(movie.get('curEpisode', 0) or 0)
+
+            if ep <= 0:
+                ep = 1 if type_val == '2' else 0
+
+            known_trailer = extract_trailer_url(
+                movie.get('trailer')
+                or movie.get('trailerUrl')
+            )
+
+            is_existing = mid in movies_map
+
+            action = (
+                "Refreshing"
+                if is_existing
+                else "Fetching"
+            )
+
+            print(
+                f"   * {title} [{action}]... ",
+                end="",
+                flush=True
+            )
+
+            # NEW PLAY API
+            stream_info = fetch_movie_stream_exact(
+                mid,
+                title,
+                se,
+                ep,
+                CONFIG['jwt_token'],
+                detail_path,
+                known_trailer
+            )
+
+            if not stream_info or not stream_info.get('url'):
+
+                print("[No Link - Skipped]", flush=True)
+                continue
+
+            # -------------------------------------------------
+            # UPDATE EXISTING MOVIE
+            # -------------------------------------------------
+
+            if is_existing:
+
+                idx = movies_map[mid]
+
+                all_movies[idx] = update_existing_movie(
+                    all_movies[idx],
+                    stream_info
+                )
+
+                print("[Success - Refreshed]", flush=True)
+
+            # -------------------------------------------------
+            # ADD NEW MOVIE
+            # -------------------------------------------------
+
             else:
-                season, episode = 0, 0
 
-            detail_path = str(movie.get("detailPath") or "")
-            trailer = extract_trailer_url(movie.get("trailer") or movie.get("trailerUrl"))
-            action = "refresh" if movie_id in movie_index else "new"
-            log.info("Movie: %s | id=%s | action=%s", title, movie_id, action)
+                formatted = format_to_desired_json(
+                    movie,
+                    stream_info,
+                    category_name
+                )
 
-            stream = fetch_movie_stream(
-                movie_id, title, season, episode, detail_path,
-                trailer, token,
+                all_movies.append(formatted)
+
+                movies_map[mid] = len(all_movies) - 1
+
+                print(
+                    f"[Success! {formatted['resolution']}]",
+                    flush=True
+                )
+
+        # -------------------------------------------------
+        # LOOP DETECTION
+        # -------------------------------------------------
+
+        if processed_this_page == 0:
+
+            print(
+                "[Loop Detected] Server is returning duplicate "
+                "pages. Ending scrape for this category.",
+                flush=True
             )
-            if not stream:
-                stats["no_stream"] += 1
-                log.warning("No available stream; keeping existing record unchanged: %s", title)
-                continue
 
-            if movie_id in movie_index:
-                index = movie_index[movie_id]
-                old = movies[index]
-                old.update(format_movie(movie, stream, "Trending"))
-                log.info("Updated existing movie: %s (%s)", title, stream["quality"])
-            else:
-                formatted = format_movie(movie, stream, "Trending")
-                movies.append(formatted)
-                movie_index[movie_id] = len(movies) - 1
-                log.info("Added movie: %s (%s)", title, stream["quality"])
-            stats["saved"] += 1
-
-        # Save after each page, including pages where streams were unavailable.
-        save_json(output_file, movies)
-
-        if processed == 0:
-            log.warning(
-                "No new movie items processed on page %d; stopping to avoid an infinite loop.",
-                page,
-            )
             break
 
-        has_more = raw_data.get("hasMore", True) if isinstance(raw_data, dict) else True
-        if has_more is False:
-            log.info("Server reports there are no more pages.")
+        # -------------------------------------------------
+        # SAVE JSON
+        # -------------------------------------------------
+
+        try:
+
+            with open(
+                output_file,
+                'w',
+                encoding='utf-8'
+            ) as f:
+
+                json.dump(
+                    all_movies,
+                    f,
+                    ensure_ascii=False,
+                    indent=4
+                )
+
+        except Exception as e:
+
+            print(f"[SAVE ERROR] {e}", flush=True)
             break
+
+        # -------------------------------------------------
+        # NEXT PAGE
+        # -------------------------------------------------
+
+        has_more = (
+            raw_data.get('hasMore', True)
+            if isinstance(raw_data, dict)
+            else True
+        )
+
+        if not has_more:
+
+            print(
+                f"[FINISHED] Reached last page for {category_name}.",
+                flush=True
+            )
+
+            break
+
+        pages_scraped_in_batch += 1
+
+        if (
+            CONFIG['cooldown_every_pages'] > 0
+            and pages_scraped_in_batch
+            % CONFIG['cooldown_every_pages'] == 0
+        ):
+
+            print(
+                f"\n[Break] Pausing for "
+                f"{CONFIG['cooldown_seconds']} seconds...",
+                flush=True
+            )
+
+            time.sleep(CONFIG['cooldown_seconds'])
+
+        else:
+
+            time.sleep(
+                CONFIG['delay_ms'] / 1000.0
+            )
 
         page += 1
-        pages_in_batch += 1
-        if (
-            CONFIG["cooldown_every_pages"] > 0
-            and pages_in_batch % CONFIG["cooldown_every_pages"] == 0
-        ):
-            log.info("Cooldown: sleeping %s seconds.", CONFIG["cooldown_seconds"])
-            time.sleep(CONFIG["cooldown_seconds"])
-        else:
-            time.sleep(CONFIG["delay_seconds"])
 
-    log.info(
-        "Finished. Stats=%s | output=%s | log=%s",
-        json.dumps(stats, ensure_ascii=False),
-        output_file,
-        LOG_FILE,
+    print(
+        f"[DONE] {category_name} -> "
+        f"Total movies saved: {len(all_movies)} "
+        f"({output_file})",
+        flush=True
     )
-    if stats["errors"]:
-        log.error("Completed with %d error(s). Check scraper_debug.log.", stats["errors"])
 
+
+# =========================================================
+# MAIN
+# =========================================================
 
 if __name__ == "__main__":
-    try:
-        scrape()
-    except KeyboardInterrupt:
-        log.warning("Stopped by user (Ctrl+C).")
-        raise SystemExit(130)
-    except Exception:
-        log.critical("Fatal unhandled error:\n%s", traceback.format_exc())
-        raise SystemExit(1)
+
+    # Keep TLS verification enabled by default.
+    # Disable only if you have a specific trusted reason.
+
+    auto_token = fetch_initial_token_and_cookie()
+
+    if auto_token:
+
+        CONFIG['jwt_token'] = auto_token
+
+        print(
+            "[SUCCESS] Automatically fetched latest JWT token!",
+            flush=True
+        )
+
+    else:
+
+        print(
+            "[WARNING] No initial JWT token found, "
+            "continuing without JWT token.",
+            flush=True
+        )
+
+    for item_config in CONFIG['ranking_lists']:
+
+        try:
+            scrape_ranking_list(item_config)
+
+        except KeyboardInterrupt:
+
+            print(
+                "\n[STOPPED] User interrupted the scraper.",
+                flush=True
+            )
+
+            break
+
+        except Exception as e:
+
+            print(
+                f"\n[CATEGORY ERROR] "
+                f"{item_config['category']}: {e}",
+                flush=True
+            )
+
+    print(
+        "\n[ALL COMPLETED] All ranking lists have been processed.",
+        flush=True
+    )
