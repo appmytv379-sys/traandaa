@@ -17,8 +17,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/12/07/50dee91d4a274273230a1b6cf5e283e5.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/12/07/50dee91d4a274273230a1b6cf5e283e5.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/resource/3af7b3041533cef74104b6015b487554.mp4?sign=403ee542658a3e7ec275765bda56f7fc&t=1798364854",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/resource/3af7b3041533cef74104b6015b487554.mp4?sign=403ee542658a3e7ec275765bda56f7fc&t=1798364854",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/resource/3af7b3041533cef74104b6015b487554.mp4?sign=20f3519ea62d881f8996136a6af1f021&t=1798393073",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/resource/3af7b3041533cef74104b6015b487554.mp4?sign=20f3519ea62d881f8996136a6af1f021&t=1798393073",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -27,10 +27,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -49,20 +53,24 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/12/05/9110ba68b1df3166e39ce34b03792cb8.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/12/05/9110ba68b1df3166e39ce34b03792cb8.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnw.hakunaymatata.com/resource/3ab4355217a47eaac9f6958b9c4e5863.mp4?sign=1b446a74d593ead57c75ba1a6a049150&t=1798365817",
-        "downUrl": "https://bcdnw.hakunaymatata.com/resource/3ab4355217a47eaac9f6958b9c4e5863.mp4?sign=1b446a74d593ead57c75ba1a6a049150&t=1798365817",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/bt/dbb6e8c55122cc2fe3884e36a5d6b26e.mp4?sign=8a76844bf1983a60b028be88fef60e6e&t=1798393421",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/bt/dbb6e8c55122cc2fe3884e36a5d6b26e.mp4?sign=8a76844bf1983a60b028be88fef60e6e&t=1798393421",
         "downStatus": "on",
         "status": "active",
         "premium": false,
         "triler": "",
         "quality": "HD",
-        "resolution": "720P",
+        "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -83,20 +91,24 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/12/11/9b11bcdb695507f496052acd754c00ae.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/12/11/9b11bcdb695507f496052acd754c00ae.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnw.hakunaymatata.com/resource/ba2f73247f63a58ad58af198f347fd1f.mp4?sign=b2785b5ca65960faa3138f9793b63043&t=1798364393",
-        "downUrl": "https://bcdnw.hakunaymatata.com/resource/ba2f73247f63a58ad58af198f347fd1f.mp4?sign=b2785b5ca65960faa3138f9793b63043&t=1798364393",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/mlsbd/68a39a6332ad243d1c736233b828201c.mp4?sign=4be8b48b4f23ddca1a62012a70dbf274&t=1798394486",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/mlsbd/68a39a6332ad243d1c736233b828201c.mp4?sign=4be8b48b4f23ddca1a62012a70dbf274&t=1798394486",
         "downStatus": "on",
         "status": "active",
         "premium": false,
         "triler": "https://macdn.aoneroom.com/media/vone/2026/08/26/2eb33f34e1b152e070ee37ce4dfbe1cf-ld.mp4",
         "quality": "HD",
-        "resolution": "720P",
+        "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -117,8 +129,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/06/19/9cba3cc5edbfca1006d6da87f065473f.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/06/19/9cba3cc5edbfca1006d6da87f065473f.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/bt/92dafe2441bb46ba9b2cb9da71b20069.mp4?sign=1a6e83e6ebb5a0856bf49bb041a4c1a3&t=1798364896",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/bt/92dafe2441bb46ba9b2cb9da71b20069.mp4?sign=1a6e83e6ebb5a0856bf49bb041a4c1a3&t=1798364896",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/bt/92dafe2441bb46ba9b2cb9da71b20069.mp4?sign=d8264c2d1efb2a2d0158ad962928da68&t=1798393821",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/bt/92dafe2441bb46ba9b2cb9da71b20069.mp4?sign=d8264c2d1efb2a2d0158ad962928da68&t=1798393821",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -127,10 +139,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -151,8 +167,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/09/24/ded94aef0b9a9709b1a488fb3e96923e.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/09/24/ded94aef0b9a9709b1a488fb3e96923e.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/vegamovies/d552c972a09d9d26705f66c435fff425.mp4?sign=55131b67883a2a9fd0ba8d39a809f075&t=1798366025",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/vegamovies/d552c972a09d9d26705f66c435fff425.mp4?sign=55131b67883a2a9fd0ba8d39a809f075&t=1798366025",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/vegamovies/d552c972a09d9d26705f66c435fff425.mp4?sign=d08e530119a41c2f1d4d3def8d8947e5&t=1798396206",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/vegamovies/d552c972a09d9d26705f66c435fff425.mp4?sign=d08e530119a41c2f1d4d3def8d8947e5&t=1798396206",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -161,10 +177,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -184,8 +204,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/12/17/0d886a8939090460016878958d5556c1.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/12/17/0d886a8939090460016878958d5556c1.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/bt/0d8378ecab33a0dc53906337f284273c.mp4?sign=1a9d1ef88db2b6b7b57006bbbe1da939&t=1798362697",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/bt/0d8378ecab33a0dc53906337f284273c.mp4?sign=1a9d1ef88db2b6b7b57006bbbe1da939&t=1798362697",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/bt/0d8378ecab33a0dc53906337f284273c.mp4?sign=422e3b2e8f009b712e75f2e0b7cb1b29&t=1798396170",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/bt/0d8378ecab33a0dc53906337f284273c.mp4?sign=422e3b2e8f009b712e75f2e0b7cb1b29&t=1798396170",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -194,10 +214,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -218,8 +242,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/12/16/9006a0b4bcf47f96a9205f7e7d369c0b.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/12/16/9006a0b4bcf47f96a9205f7e7d369c0b.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/bt/d007da3eee1c00d151ab9f74b1087e95.mp4?sign=fcce9ad12d10c37eb9b41c24d35c2e6f&t=1798365526",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/bt/d007da3eee1c00d151ab9f74b1087e95.mp4?sign=fcce9ad12d10c37eb9b41c24d35c2e6f&t=1798365526",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/bt/d007da3eee1c00d151ab9f74b1087e95.mp4?sign=fbe68fb9d842edd2e620368b48839133&t=1798396084",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/bt/d007da3eee1c00d151ab9f74b1087e95.mp4?sign=fbe68fb9d842edd2e620368b48839133&t=1798396084",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -228,10 +252,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -252,8 +280,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/09/08/9f6c5efbd34f2e0a8899d7a7171efb56.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/09/08/9f6c5efbd34f2e0a8899d7a7171efb56.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/bt/8d271bd3bef1cc9f9caf266eeee4fbf9.mp4?sign=bbd1150a3e8a98cf04f2559639ecd774&t=1798362368",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/bt/8d271bd3bef1cc9f9caf266eeee4fbf9.mp4?sign=bbd1150a3e8a98cf04f2559639ecd774&t=1798362368",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/bt/8d271bd3bef1cc9f9caf266eeee4fbf9.mp4?sign=366c90c4005f1ff623c7f19d2a606eaf&t=1798397027",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/bt/8d271bd3bef1cc9f9caf266eeee4fbf9.mp4?sign=366c90c4005f1ff623c7f19d2a606eaf&t=1798397027",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -262,10 +290,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -286,8 +318,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/11/21/27989f53710da73ed7252112d66f4234.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/11/21/27989f53710da73ed7252112d66f4234.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/bt/02ac883a814a975a2d9f662fce93023b.mp4?sign=34b7d36b9f23f3630c9d69900ec5c104&t=1798363378",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/bt/02ac883a814a975a2d9f662fce93023b.mp4?sign=34b7d36b9f23f3630c9d69900ec5c104&t=1798363378",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/bt/02ac883a814a975a2d9f662fce93023b.mp4?sign=fb762e8cf4354ef65af03e91e68b574e&t=1798397031",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/bt/02ac883a814a975a2d9f662fce93023b.mp4?sign=fb762e8cf4354ef65af03e91e68b574e&t=1798397031",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -296,10 +328,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -320,8 +356,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/12/06/39000cacf6a73d1374f218b272b022d3.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/12/06/39000cacf6a73d1374f218b272b022d3.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/bt/482ccd215b6ff4d87f81bb780006dab5.mp4?sign=61ce6b0b9576eb8e4ad9cad84a6d3dbf&t=1798365123",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/bt/482ccd215b6ff4d87f81bb780006dab5.mp4?sign=61ce6b0b9576eb8e4ad9cad84a6d3dbf&t=1798365123",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/bt/482ccd215b6ff4d87f81bb780006dab5.mp4?sign=760e380f07d8e682e080ba0968d7ffe1&t=1798397035",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/bt/482ccd215b6ff4d87f81bb780006dab5.mp4?sign=760e380f07d8e682e080ba0968d7ffe1&t=1798397035",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -330,10 +366,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -354,8 +394,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/12/17/cd761b8823112ed2f313178f2ebe7591.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/12/17/cd761b8823112ed2f313178f2ebe7591.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/bt/e26044f1b275ddaf74298eb3c21e67fb.mp4?sign=4f192232b88cfeefae09833574ed7460&t=1798362149",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/bt/e26044f1b275ddaf74298eb3c21e67fb.mp4?sign=4f192232b88cfeefae09833574ed7460&t=1798362149",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/bt/e26044f1b275ddaf74298eb3c21e67fb.mp4?sign=ccadb71d6a1a4618a10691ca434d97d9&t=1798396044",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/bt/e26044f1b275ddaf74298eb3c21e67fb.mp4?sign=ccadb71d6a1a4618a10691ca434d97d9&t=1798396044",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -364,10 +404,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -388,19 +432,19 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/12/16/8d416d1c4b59980cd086e93b152488af.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/12/16/8d416d1c4b59980cd086e93b152488af.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://macdn.aoneroom.com/other/2026/10/10/80da52722ee7de7a4303290af6783424.mp4",
-        "downUrl": "https://macdn.aoneroom.com/other/2026/10/10/80da52722ee7de7a4303290af6783424.mp4",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/bt/12cef766862129b5ca0fd9173074a7f4.mp4?sign=c998594ecf1e2c1481680258cc8150f4&t=1798393610",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/bt/12cef766862129b5ca0fd9173074a7f4.mp4?sign=c998594ecf1e2c1481680258cc8150f4&t=1798393610",
         "downStatus": "on",
         "status": "active",
         "premium": false,
         "triler": "",
         "quality": "HD",
-        "resolution": "HD",
+        "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "referer": "https://movieboxwatch.com/",
-            "origin": "https://movieboxwatch.com",
-            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
             "cookie": "",
             "sec-ch-ua-platform": "Windows",
             "sec-fetch-dest": "empty",
@@ -426,8 +470,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/12/07/dd79b17c2c6f829b823b06661740276d.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/12/07/dd79b17c2c6f829b823b06661740276d.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/vegamovies/f3613f15719ebb1d3ab5a19172db0cfa.mp4?sign=6d4b718bc331844a0c236e55fd1c9326&t=1798366186",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/vegamovies/f3613f15719ebb1d3ab5a19172db0cfa.mp4?sign=6d4b718bc331844a0c236e55fd1c9326&t=1798366186",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/vegamovies/f3613f15719ebb1d3ab5a19172db0cfa.mp4?sign=40d40b99f4cf85c938450cbad9d3253d&t=1798393172",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/vegamovies/f3613f15719ebb1d3ab5a19172db0cfa.mp4?sign=40d40b99f4cf85c938450cbad9d3253d&t=1798393172",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -436,10 +480,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -460,8 +508,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/06/22/8f2485228e49491ee2fa09231c5f5559.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/06/22/8f2485228e49491ee2fa09231c5f5559.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/resource/f7e008bd0a3d462e9029a2a76d47707c.mp4?sign=1b4894296a8d48d20f99b45504a640e1&t=1798366205",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/resource/f7e008bd0a3d462e9029a2a76d47707c.mp4?sign=1b4894296a8d48d20f99b45504a640e1&t=1798366205",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/resource/f7e008bd0a3d462e9029a2a76d47707c.mp4?sign=f0ac30ff07eea9b9ba968831dae0b018&t=1798397056",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/resource/f7e008bd0a3d462e9029a2a76d47707c.mp4?sign=f0ac30ff07eea9b9ba968831dae0b018&t=1798397056",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -470,10 +518,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -493,8 +545,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/0e791bbe78f0dc49e83fb23bbb91e433.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/0e791bbe78f0dc49e83fb23bbb91e433.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/resource/5db56be6d86367ce81667d6b164442bf.mp4?sign=ad85a0479718c93d50c0b94f2c756200&t=1798363652",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/resource/5db56be6d86367ce81667d6b164442bf.mp4?sign=ad85a0479718c93d50c0b94f2c756200&t=1798363652",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/resource/5db56be6d86367ce81667d6b164442bf.mp4?sign=33aa456357eab542c8aa2b2411887ca1&t=1798395084",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/resource/5db56be6d86367ce81667d6b164442bf.mp4?sign=33aa456357eab542c8aa2b2411887ca1&t=1798395084",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -503,10 +555,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -527,8 +583,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/11/18/5d5911d65b0d60ebb79bacf35581728d.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/11/18/5d5911d65b0d60ebb79bacf35581728d.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/resource/e03c6c554f3570de653007362e92da51.mp4?sign=eafcf7e4da8acde31a93b0c90d4a6439&t=1798366239",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/resource/e03c6c554f3570de653007362e92da51.mp4?sign=eafcf7e4da8acde31a93b0c90d4a6439&t=1798366239",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/resource/e03c6c554f3570de653007362e92da51.mp4?sign=213eb8b2fb41ec9ce93fa1f3fbe7e871&t=1798393917",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/resource/e03c6c554f3570de653007362e92da51.mp4?sign=213eb8b2fb41ec9ce93fa1f3fbe7e871&t=1798393917",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -537,10 +593,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -561,19 +621,19 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/5336b7f76dfe72b0796f848b1a5e9023.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/5336b7f76dfe72b0796f848b1a5e9023.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://macdn.aoneroom.com/other/2026/10/10/80da52722ee7de7a4303290af6783424.mp4",
-        "downUrl": "https://macdn.aoneroom.com/other/2026/10/10/80da52722ee7de7a4303290af6783424.mp4",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/bt/e6845ba629bf053ba10a45c7a4317045.mp4?sign=d4a51b9ef56e95c65e5e3040f2f67c3c&t=1798394484",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/bt/e6845ba629bf053ba10a45c7a4317045.mp4?sign=d4a51b9ef56e95c65e5e3040f2f67c3c&t=1798394484",
         "downStatus": "on",
         "status": "active",
         "premium": false,
         "triler": "https://macdn.aoneroom.com/media/vone/2025/09/11/1329baad506ae6130778cef53d2d2cbb-ld.mp4",
         "quality": "HD",
-        "resolution": "HD",
+        "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "referer": "https://movieboxwatch.com/",
-            "origin": "https://movieboxwatch.com",
-            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
             "cookie": "",
             "sec-ch-ua-platform": "Windows",
             "sec-fetch-dest": "empty",
@@ -598,8 +658,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/12/10/6d74828b771ace9d63d2398dbccb61ef.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/12/10/6d74828b771ace9d63d2398dbccb61ef.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/bt/6d0400e3d92fcc7a9b3d347614b77e85.mp4?sign=f259d055ab8d6c64530f112011fb7a77&t=1798363295",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/bt/6d0400e3d92fcc7a9b3d347614b77e85.mp4?sign=f259d055ab8d6c64530f112011fb7a77&t=1798363295",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/bt/6d0400e3d92fcc7a9b3d347614b77e85.mp4?sign=04cd077f2d1e79df95f5ede8db3426d7&t=1798397070",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/bt/6d0400e3d92fcc7a9b3d347614b77e85.mp4?sign=04cd077f2d1e79df95f5ede8db3426d7&t=1798397070",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -608,10 +668,14 @@
         "resolution": "360P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -631,8 +695,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/12/07/89cb9b95571f4d326c4e75867f901880.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/12/07/89cb9b95571f4d326c4e75867f901880.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/resource/af6948f333607c8b471c4284dc136763.mp4?sign=aab43d72860c5ebafad515a8195d2289&t=1798366060",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/resource/af6948f333607c8b471c4284dc136763.mp4?sign=aab43d72860c5ebafad515a8195d2289&t=1798366060",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/resource/af6948f333607c8b471c4284dc136763.mp4?sign=1b9e6827eacac1b7d7cc8a763fef890b&t=1798397073",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/resource/af6948f333607c8b471c4284dc136763.mp4?sign=1b9e6827eacac1b7d7cc8a763fef890b&t=1798397073",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -641,10 +705,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -664,8 +732,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/11/22/1949982eda5f44d4ea472dcb4fccafdb-s.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/11/22/1949982eda5f44d4ea472dcb4fccafdb-s.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/resource/6de2d6dc8da02bb646329e2dd3de7f72.mp4?sign=25c43c7d240ed1bb2093dbd81dfeff71&t=1798366337",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/resource/6de2d6dc8da02bb646329e2dd3de7f72.mp4?sign=25c43c7d240ed1bb2093dbd81dfeff71&t=1798366337",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/resource/6de2d6dc8da02bb646329e2dd3de7f72.mp4?sign=1e3c8867eb5b9b53175d83347625acab&t=1798393978",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/resource/6de2d6dc8da02bb646329e2dd3de7f72.mp4?sign=1e3c8867eb5b9b53175d83347625acab&t=1798393978",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -674,10 +742,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -698,8 +770,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/12/17/1aea04f36d2f586dd682871e199403b0.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/12/17/1aea04f36d2f586dd682871e199403b0.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/bt/ec354896cb7f0cecfba5daaacbb0a6a2.mp4?sign=b4887e8d4b7667b7ba8b666bad7f2cc1&t=1798366363",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/bt/ec354896cb7f0cecfba5daaacbb0a6a2.mp4?sign=b4887e8d4b7667b7ba8b666bad7f2cc1&t=1798366363",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/bt/ec354896cb7f0cecfba5daaacbb0a6a2.mp4?sign=8fb5d0be639fea33be2a739646432d8c&t=1798397079",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/bt/ec354896cb7f0cecfba5daaacbb0a6a2.mp4?sign=8fb5d0be639fea33be2a739646432d8c&t=1798397079",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -708,10 +780,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -732,8 +808,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/11/12/88f197dea4fa9f59804f7eadd89c0697.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/11/12/88f197dea4fa9f59804f7eadd89c0697.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/resource/093d16b1df70d3277f3266a8c3f6b48c.mp4?sign=f1803d43cae7e6849efc98149495f5ea&t=1798364661",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/resource/093d16b1df70d3277f3266a8c3f6b48c.mp4?sign=f1803d43cae7e6849efc98149495f5ea&t=1798364661",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/resource/093d16b1df70d3277f3266a8c3f6b48c.mp4?sign=5f32e2ae8d44bdca7b83ea415230e25e&t=1798397029",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/resource/093d16b1df70d3277f3266a8c3f6b48c.mp4?sign=5f32e2ae8d44bdca7b83ea415230e25e&t=1798397029",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -742,10 +818,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -766,20 +846,24 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/10/31/7ebe61ca12d33db4ac1a0a9112031a81.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/10/31/7ebe61ca12d33db4ac1a0a9112031a81.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnw.hakunaymatata.com/resource/6737a345bfb601831d5bfc5b223a9f51.mp4?sign=31365db70ffe048776e222b9a72a7f10&t=1798366395",
-        "downUrl": "https://bcdnw.hakunaymatata.com/resource/6737a345bfb601831d5bfc5b223a9f51.mp4?sign=31365db70ffe048776e222b9a72a7f10&t=1798366395",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/resource/efec0bd884bd52f0567531150ce60851.mp4?sign=a248c6a14ea997ce2b30660dee77d664&t=1798397086",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/resource/efec0bd884bd52f0567531150ce60851.mp4?sign=a248c6a14ea997ce2b30660dee77d664&t=1798397086",
         "downStatus": "on",
         "status": "active",
         "premium": false,
         "triler": "https://macdn.aoneroom.com/media/vone/2025/08/28/f2b2e5ba898f95154470ba7776407586-ld.mp4",
         "quality": "HD",
-        "resolution": "720P",
+        "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -798,8 +882,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/07/31/0ccd5e1db6a6dc3f73b9b37ef95ec93c.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/07/31/0ccd5e1db6a6dc3f73b9b37ef95ec93c.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/resource/df04916d42951a478f61599d404809d1.mp4?sign=338d581407acc712297cc9c5b2d4b12a&t=1798363146",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/resource/df04916d42951a478f61599d404809d1.mp4?sign=338d581407acc712297cc9c5b2d4b12a&t=1798363146",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/resource/df04916d42951a478f61599d404809d1.mp4?sign=38f2451cff3bb1518a0f9421cd676740&t=1798395507",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/resource/df04916d42951a478f61599d404809d1.mp4?sign=38f2451cff3bb1518a0f9421cd676740&t=1798395507",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -808,10 +892,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -832,8 +920,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/12/16/a26f4c847ab014eac7470e824280f127.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/12/16/a26f4c847ab014eac7470e824280f127.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/resource/0a3cca8c71aeda6fa6c1ca45b4b5a451.mp4?sign=55eadfa8571f60f0b6eff729778afbbd&t=1798366038",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/resource/0a3cca8c71aeda6fa6c1ca45b4b5a451.mp4?sign=55eadfa8571f60f0b6eff729778afbbd&t=1798366038",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/resource/0a3cca8c71aeda6fa6c1ca45b4b5a451.mp4?sign=c757b071786fbad062c57287fc44f6fb&t=1798393492",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/resource/0a3cca8c71aeda6fa6c1ca45b4b5a451.mp4?sign=c757b071786fbad062c57287fc44f6fb&t=1798393492",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -842,10 +930,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -866,8 +958,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/12/07/955966977dcd539b1ade94c1a03018c7.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/12/07/955966977dcd539b1ade94c1a03018c7.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/resource/10b2dc5aa004090e6250a92f549edd32.mp4?sign=2aa859bca24dd03ddf3f32d943e01ecd&t=1798366440",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/resource/10b2dc5aa004090e6250a92f549edd32.mp4?sign=2aa859bca24dd03ddf3f32d943e01ecd&t=1798366440",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/resource/10b2dc5aa004090e6250a92f549edd32.mp4?sign=21c230005acbfcf28944f17ffdf84b80&t=1798394256",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/resource/10b2dc5aa004090e6250a92f549edd32.mp4?sign=21c230005acbfcf28944f17ffdf84b80&t=1798394256",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -876,10 +968,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -900,8 +996,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2025/10/05/2b4436ea7ddf57aef5956c08ec09d850.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2025/10/05/2b4436ea7ddf57aef5956c08ec09d850.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/bt/9df5d985c7d14e4e184b33802cfa454c.mp4?sign=3c8e7f604f003f0805e151a296a37f70&t=1798366189",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/bt/9df5d985c7d14e4e184b33802cfa454c.mp4?sign=3c8e7f604f003f0805e151a296a37f70&t=1798366189",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/bt/9df5d985c7d14e4e184b33802cfa454c.mp4?sign=a07404e7e75a09c82d61519e568d676e&t=1798395368",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/bt/9df5d985c7d14e4e184b33802cfa454c.mp4?sign=a07404e7e75a09c82d61519e568d676e&t=1798395368",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -910,10 +1006,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -934,8 +1034,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/b64c210d24ffe0a298fda74b8ffb08d5.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/b64c210d24ffe0a298fda74b8ffb08d5.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250611/3fd65408d0980f6dd974564c091aebcd.mp4?sign=2b024758873fa5cbdd1efc7f36ebfcd9&t=1798366466",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250611/3fd65408d0980f6dd974564c091aebcd.mp4?sign=2b024758873fa5cbdd1efc7f36ebfcd9&t=1798366466",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250611/3fd65408d0980f6dd974564c091aebcd.mp4?sign=328d59d1e88458482674de7e57d888d6&t=1798393365",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250611/3fd65408d0980f6dd974564c091aebcd.mp4?sign=328d59d1e88458482674de7e57d888d6&t=1798393365",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -944,10 +1044,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -968,8 +1072,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/2a7615afad708ae4b82845fa2dfba073.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/2a7615afad708ae4b82845fa2dfba073.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250607/3a7bb1c513bbc532cbdc487af24ca077.mp4?sign=b841c151958f438965b841b7cf66a71a&t=1798366480",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250607/3a7bb1c513bbc532cbdc487af24ca077.mp4?sign=b841c151958f438965b841b7cf66a71a&t=1798366480",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250607/3a7bb1c513bbc532cbdc487af24ca077.mp4?sign=4917b376a00927e80e73ca33240c1854&t=1798394488",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250607/3a7bb1c513bbc532cbdc487af24ca077.mp4?sign=4917b376a00927e80e73ca33240c1854&t=1798394488",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -978,10 +1082,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -1039,8 +1147,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/35d48771fa79851155994620c5a15714.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/35d48771fa79851155994620c5a15714.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/bt/22cf16283d9e4a9993c5396e67c87a52.mp4?sign=0b42a3c0ddbaf0387a5cf6ef90c25593&t=1798366521",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/bt/22cf16283d9e4a9993c5396e67c87a52.mp4?sign=0b42a3c0ddbaf0387a5cf6ef90c25593&t=1798366521",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/bt/22cf16283d9e4a9993c5396e67c87a52.mp4?sign=da17e477c86791d241dae499ac6da759&t=1798397120",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/bt/22cf16283d9e4a9993c5396e67c87a52.mp4?sign=da17e477c86791d241dae499ac6da759&t=1798397120",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -1049,10 +1157,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -1073,8 +1185,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/2e824b02e68bde79eca10753602fe590.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/2e824b02e68bde79eca10753602fe590.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250601/a1e014db860eec2ba3e273333334d6fd.mp4?sign=f79d41257fcb75827de52d4f68ff17d4&t=1798366545",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250601/a1e014db860eec2ba3e273333334d6fd.mp4?sign=f79d41257fcb75827de52d4f68ff17d4&t=1798366545",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250601/a1e014db860eec2ba3e273333334d6fd.mp4?sign=d548eb3a1d0904be4c8a3b5743cfea04&t=1798397124",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250601/a1e014db860eec2ba3e273333334d6fd.mp4?sign=d548eb3a1d0904be4c8a3b5743cfea04&t=1798397124",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -1083,10 +1195,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -1107,8 +1223,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/67d290445db48e56f28d71d4c9896850.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/67d290445db48e56f28d71d4c9896850.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/resource/8b1d414a9a30032cd9b2f666d1783ef9.mp4?sign=729524a21589dc1e0544503b62d0c9ed&t=1798366563",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/resource/8b1d414a9a30032cd9b2f666d1783ef9.mp4?sign=729524a21589dc1e0544503b62d0c9ed&t=1798366563",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/resource/8b1d414a9a30032cd9b2f666d1783ef9.mp4?sign=9342978bb3ec3ed038eeb19d678228b0&t=1798397128",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/resource/8b1d414a9a30032cd9b2f666d1783ef9.mp4?sign=9342978bb3ec3ed038eeb19d678228b0&t=1798397128",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -1117,10 +1233,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -1140,8 +1260,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/3a4f26e7f9de925252973a9846f90b09.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/3a4f26e7f9de925252973a9846f90b09.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/bt/862f584ca9ed44ace3ebe278ae8611da.mp4?sign=d0a7fd527fad5dbbf064ffd29950ab53&t=1798366583",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/bt/862f584ca9ed44ace3ebe278ae8611da.mp4?sign=d0a7fd527fad5dbbf064ffd29950ab53&t=1798366583",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/bt/862f584ca9ed44ace3ebe278ae8611da.mp4?sign=93453838ceb6584370585e37de5a8687&t=1798396079",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/bt/862f584ca9ed44ace3ebe278ae8611da.mp4?sign=93453838ceb6584370585e37de5a8687&t=1798396079",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -1150,10 +1270,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -1173,8 +1297,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/2ace4e28fecf9fb4e6322ba606fd892d.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/2ace4e28fecf9fb4e6322ba606fd892d.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250608/3dbe758a50d45650a4ae6508497e1ccc.mp4?sign=14cd68d57ac00b5f9d383924724fdcad&t=1798366600",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250608/3dbe758a50d45650a4ae6508497e1ccc.mp4?sign=14cd68d57ac00b5f9d383924724fdcad&t=1798366600",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250608/3dbe758a50d45650a4ae6508497e1ccc.mp4?sign=5dd7d2d62a5e2cce55e546ded505aa54&t=1798394675",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250608/3dbe758a50d45650a4ae6508497e1ccc.mp4?sign=5dd7d2d62a5e2cce55e546ded505aa54&t=1798394675",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -1183,10 +1307,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -1206,8 +1334,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/507bb1837aa4a251a78385046c9a9f6b.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/507bb1837aa4a251a78385046c9a9f6b.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250609/77ac73e1001e132a54435b5becb827f4.mp4?sign=96983848a487a21538db17f76ddc58ed&t=1798366617",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250609/77ac73e1001e132a54435b5becb827f4.mp4?sign=96983848a487a21538db17f76ddc58ed&t=1798366617",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250609/77ac73e1001e132a54435b5becb827f4.mp4?sign=ad750f8b695c9c383ceb2e7896213ac7&t=1798394600",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250609/77ac73e1001e132a54435b5becb827f4.mp4?sign=ad750f8b695c9c383ceb2e7896213ac7&t=1798394600",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -1216,10 +1344,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -1240,8 +1372,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/70e818f0bdfdc1cfe466b6f83a23705c.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/70e818f0bdfdc1cfe466b6f83a23705c.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250605/10783e24707f443185e25d83c54afa0f.mp4?sign=4463be51f9144065b9a8e089e5a672fa&t=1798366636",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250605/10783e24707f443185e25d83c54afa0f.mp4?sign=4463be51f9144065b9a8e089e5a672fa&t=1798366636",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250605/10783e24707f443185e25d83c54afa0f.mp4?sign=649851463b428200a040a11140170cab&t=1798397146",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250605/10783e24707f443185e25d83c54afa0f.mp4?sign=649851463b428200a040a11140170cab&t=1798397146",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -1250,10 +1382,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -1274,8 +1410,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/54ecceff922777a028ff3cbf3bda612c.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/54ecceff922777a028ff3cbf3bda612c.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250609/f085f30a4300d575bc9080704aac1967.mp4?sign=53002b4f04a96280e16898e96c57f5ca&t=1798365780",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250609/f085f30a4300d575bc9080704aac1967.mp4?sign=53002b4f04a96280e16898e96c57f5ca&t=1798365780",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250609/f085f30a4300d575bc9080704aac1967.mp4?sign=7ea970e06c721c05e2adad8d096bc742&t=1798394549",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250609/f085f30a4300d575bc9080704aac1967.mp4?sign=7ea970e06c721c05e2adad8d096bc742&t=1798394549",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -1284,10 +1420,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -1306,19 +1446,19 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/5605ace7e56fda6c5f115ce7a67438ea.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/5605ace7e56fda6c5f115ce7a67438ea.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://macdn.aoneroom.com/other/2026/10/10/80da52722ee7de7a4303290af6783424.mp4",
-        "downUrl": "https://macdn.aoneroom.com/other/2026/10/10/80da52722ee7de7a4303290af6783424.mp4",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/resource/2eb829a653a09a8bcd21426a5a0ff948.mp4?sign=1cc666a4e2d26eeb7561d415ad3c0ada&t=1798395398",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/resource/2eb829a653a09a8bcd21426a5a0ff948.mp4?sign=1cc666a4e2d26eeb7561d415ad3c0ada&t=1798395398",
         "downStatus": "on",
         "status": "active",
         "premium": false,
         "triler": "https://macdn.aoneroom.com/media/vone/2024/12/19/37eaf03f86b9a6f48bb1efac87823514-sd.mp4",
         "quality": "HD",
-        "resolution": "HD",
+        "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "referer": "https://movieboxwatch.com/",
-            "origin": "https://movieboxwatch.com",
-            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
             "cookie": "",
             "sec-ch-ua-platform": "Windows",
             "sec-fetch-dest": "empty",
@@ -1344,8 +1484,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2025/11/02/bfb96782f522a2cdfeef7652879b66df.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2025/11/02/bfb96782f522a2cdfeef7652879b66df.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250609/18c6d4c9d2b96357d02227d19cc0be19.mp4?sign=87e642176166962979c9943834eb53b2&t=1798366462",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250609/18c6d4c9d2b96357d02227d19cc0be19.mp4?sign=87e642176166962979c9943834eb53b2&t=1798366462",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250609/18c6d4c9d2b96357d02227d19cc0be19.mp4?sign=1c10e0f21f5b92ce6a0860e3b831c922&t=1798394920",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250609/18c6d4c9d2b96357d02227d19cc0be19.mp4?sign=1c10e0f21f5b92ce6a0860e3b831c922&t=1798394920",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -1354,10 +1494,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -1378,8 +1522,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/6c55a9fd5ce4a3ec96f7004b1c269984.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/6c55a9fd5ce4a3ec96f7004b1c269984.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/bt/e080c38f97c84b8a9714d5116cb19f8b.mp4?sign=656c470f92056f5c51e382e0a1030197&t=1798363653",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/bt/e080c38f97c84b8a9714d5116cb19f8b.mp4?sign=656c470f92056f5c51e382e0a1030197&t=1798363653",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/bt/e080c38f97c84b8a9714d5116cb19f8b.mp4?sign=88a2aa6bea323f74375993e60766c686&t=1798396820",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/bt/e080c38f97c84b8a9714d5116cb19f8b.mp4?sign=88a2aa6bea323f74375993e60766c686&t=1798396820",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -1388,10 +1532,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -1412,8 +1560,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/9881126042c76c975ae47a3c7bf9bc57.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/9881126042c76c975ae47a3c7bf9bc57.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250609/64afdeaccebffc748460d3bf99b55e86.mp4?sign=f1e10fc58cc72576f113966f05d4e8e2&t=1798364328",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250609/64afdeaccebffc748460d3bf99b55e86.mp4?sign=f1e10fc58cc72576f113966f05d4e8e2&t=1798364328",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250609/64afdeaccebffc748460d3bf99b55e86.mp4?sign=f2c291039270135666b2ccc533c0f52b&t=1798394155",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250609/64afdeaccebffc748460d3bf99b55e86.mp4?sign=f2c291039270135666b2ccc533c0f52b&t=1798394155",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -1422,10 +1570,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -1446,8 +1598,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/788c80b917e509b773f026bcaa282559.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/788c80b917e509b773f026bcaa282559.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/resource/1f87820615231d42d312a620db5c5ad3.mp4?sign=637ce9e64e77e93970951da07d1e28e5&t=1798366296",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/resource/1f87820615231d42d312a620db5c5ad3.mp4?sign=637ce9e64e77e93970951da07d1e28e5&t=1798366296",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/resource/1f87820615231d42d312a620db5c5ad3.mp4?sign=f0f927595b87b2ff58468db7b0b38ee0&t=1798397175",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/resource/1f87820615231d42d312a620db5c5ad3.mp4?sign=f0f927595b87b2ff58468db7b0b38ee0&t=1798397175",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -1456,10 +1608,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -1480,8 +1636,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/b1f9b5dac5dc183a6cbb2401137f7890.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/b1f9b5dac5dc183a6cbb2401137f7890.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/convert-h264/973f55b63a612968d649a311ee50841e.mp4?sign=d41330e0b760316cb0ab3c9d27c6ddd4&t=1798366796",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/convert-h264/973f55b63a612968d649a311ee50841e.mp4?sign=d41330e0b760316cb0ab3c9d27c6ddd4&t=1798366796",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/convert-h264/973f55b63a612968d649a311ee50841e.mp4?sign=6634852104aa033aca39adb1de153b3b&t=1798395054",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/convert-h264/973f55b63a612968d649a311ee50841e.mp4?sign=6634852104aa033aca39adb1de153b3b&t=1798395054",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -1490,10 +1646,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -1514,8 +1674,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/d973a45a29186af9813788a6ef385300.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/d973a45a29186af9813788a6ef385300.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/mkvcnimas/a62ba89f1e02b45bb6cf571e66b5b82c.mp4?sign=263378d5835cd0df96190bdb445d7409&t=1798364124",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/mkvcnimas/a62ba89f1e02b45bb6cf571e66b5b82c.mp4?sign=263378d5835cd0df96190bdb445d7409&t=1798364124",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/mkvcnimas/a62ba89f1e02b45bb6cf571e66b5b82c.mp4?sign=fd01ef794831916e260ffb7b87e6889e&t=1798397184",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/mkvcnimas/a62ba89f1e02b45bb6cf571e66b5b82c.mp4?sign=fd01ef794831916e260ffb7b87e6889e&t=1798397184",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -1524,10 +1684,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -1548,20 +1712,24 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/2afde0e926a72e20c504d1ff44e1f314.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/2afde0e926a72e20c504d1ff44e1f314.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnw.hakunaymatata.com/tran-audio/20250608/d5b78afc005ee6124aa11d19f56c3445.mp4?sign=900ddabc20c2d0b1589075c6c3996ad2&t=1798363374",
-        "downUrl": "https://bcdnw.hakunaymatata.com/tran-audio/20250608/d5b78afc005ee6124aa11d19f56c3445.mp4?sign=900ddabc20c2d0b1589075c6c3996ad2&t=1798363374",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250608/5ab7b88d9472bfb9b49162b07aa0aa8b.mp4?sign=8f2d477adee3ed147508029042abdcc7&t=1798397191",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250608/5ab7b88d9472bfb9b49162b07aa0aa8b.mp4?sign=8f2d477adee3ed147508029042abdcc7&t=1798397191",
         "downStatus": "on",
         "status": "active",
         "premium": false,
         "triler": "https://macdn.aoneroom.com/media/vone/2024/02/18/e8dcbc8807ac6ead7e3874e4b6a3c472-sd.mp4",
         "quality": "HD",
-        "resolution": "720P",
+        "resolution": "360P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -1582,8 +1750,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/ade5fd429448db1da8b32041e9f46a0b.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/ade5fd429448db1da8b32041e9f46a0b.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250609/9b9fbc9c5e48144401e951d3beb6f4eb.mp4?sign=fb358666c74bed515f3771b17c404c30&t=1798366564",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250609/9b9fbc9c5e48144401e951d3beb6f4eb.mp4?sign=fb358666c74bed515f3771b17c404c30&t=1798366564",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250609/9b9fbc9c5e48144401e951d3beb6f4eb.mp4?sign=452a96b2c06bd66798d91493942b5e14&t=1798395626",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250609/9b9fbc9c5e48144401e951d3beb6f4eb.mp4?sign=452a96b2c06bd66798d91493942b5e14&t=1798395626",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -1592,10 +1760,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -1616,20 +1788,24 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/d5d4623300ebab2e73a68ace0f2b219e.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/d5d4623300ebab2e73a68ace0f2b219e.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnw.hakunaymatata.com/tran-audio/20250609/e7fbaf5b7e4bed1e0dd4a652d40e2274.mp4?sign=c38ee2fee3bcf24617b2022567f0d98d&t=1798366098",
-        "downUrl": "https://bcdnw.hakunaymatata.com/tran-audio/20250609/e7fbaf5b7e4bed1e0dd4a652d40e2274.mp4?sign=c38ee2fee3bcf24617b2022567f0d98d&t=1798366098",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250609/cee7a92666b296ca257ea2b30a507a46.mp4?sign=296d6a6d1a3ebdb5ddbf862e1d1afaac&t=1798395616",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250609/cee7a92666b296ca257ea2b30a507a46.mp4?sign=296d6a6d1a3ebdb5ddbf862e1d1afaac&t=1798395616",
         "downStatus": "on",
         "status": "active",
         "premium": false,
         "triler": "https://macdn.aoneroom.com/media/vone/2024/03/19/0bc8b9214011859d99c1bae039ecf500-sd.mp4",
         "quality": "HD",
-        "resolution": "720P",
+        "resolution": "360P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -1650,8 +1826,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/a5b0d57160500bd9d45ccea46c2d68ca.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/a5b0d57160500bd9d45ccea46c2d68ca.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/resource/d38d6ea353aa659176bd86cf0cf2b4e9.mp4?sign=4d0082cc9f5fde141c8c56e2576347cd&t=1798366893",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/resource/d38d6ea353aa659176bd86cf0cf2b4e9.mp4?sign=4d0082cc9f5fde141c8c56e2576347cd&t=1798366893",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/resource/d38d6ea353aa659176bd86cf0cf2b4e9.mp4?sign=6584fe8a152e9df3b115090c5fc11428&t=1798397204",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/resource/d38d6ea353aa659176bd86cf0cf2b4e9.mp4?sign=6584fe8a152e9df3b115090c5fc11428&t=1798397204",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -1660,10 +1836,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -1684,8 +1864,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2025/11/02/e6a6cdb59f289a4ca6815250b7d2b120.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2025/11/02/e6a6cdb59f289a4ca6815250b7d2b120.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/resource/997eca02108f646c542dc176787066df.mp4?sign=33531154856a2ab8709ac09a7ffa8b08&t=1798366843",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/resource/997eca02108f646c542dc176787066df.mp4?sign=33531154856a2ab8709ac09a7ffa8b08&t=1798366843",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/resource/997eca02108f646c542dc176787066df.mp4?sign=85f9c7bcf946cbd756a836f8e975ed82&t=1798397208",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/resource/997eca02108f646c542dc176787066df.mp4?sign=85f9c7bcf946cbd756a836f8e975ed82&t=1798397208",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -1694,10 +1874,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -1717,20 +1901,24 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/4fa8eb4ad784203bea533b5647aaf122.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/4fa8eb4ad784203bea533b5647aaf122.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnw.hakunaymatata.com/tran-audio/20250609/4da4654a0b915761a79bdcc9fd52ee61.mp4?sign=88ac34c4bffb6613efe55cc9689df962&t=1798366189",
-        "downUrl": "https://bcdnw.hakunaymatata.com/tran-audio/20250609/4da4654a0b915761a79bdcc9fd52ee61.mp4?sign=88ac34c4bffb6613efe55cc9689df962&t=1798366189",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/bt/48d086d48539fd5c9c58bc7194049521.mp4?sign=64081403ab8db3211cff7ab728b1ce8f&t=1798394536",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/bt/48d086d48539fd5c9c58bc7194049521.mp4?sign=64081403ab8db3211cff7ab728b1ce8f&t=1798394536",
         "downStatus": "on",
         "status": "active",
         "premium": false,
         "triler": "https://macdn.aoneroom.com/media/vone/2024/08/20/c197bd289f52eae1ed3bdc47d1e7b4ea-sd.mp4",
         "quality": "HD",
-        "resolution": "720P",
+        "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -1750,8 +1938,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/0cb25eceeb612f00e821d41274af5d3d.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/0cb25eceeb612f00e821d41274af5d3d.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250625/e82dba0523b0217a1758afd5b118964b.mp4?sign=f7347c83bb9c8ff13a55f92665a49db1&t=1798366947",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250625/e82dba0523b0217a1758afd5b118964b.mp4?sign=f7347c83bb9c8ff13a55f92665a49db1&t=1798366947",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250625/e82dba0523b0217a1758afd5b118964b.mp4?sign=a773cf6ebc36fd50c6cb04cf9fa9820e&t=1798397216",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250625/e82dba0523b0217a1758afd5b118964b.mp4?sign=a773cf6ebc36fd50c6cb04cf9fa9820e&t=1798397216",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -1760,10 +1948,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -1822,8 +2014,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/01/27/2cdf1189ab025b61df1377f297c551b9.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/01/27/2cdf1189ab025b61df1377f297c551b9.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250626/05207ae992cb78dc158edb8d0af08d52.mp4?sign=4427505d241cde71833cddb73fb07b21&t=1798366979",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250626/05207ae992cb78dc158edb8d0af08d52.mp4?sign=4427505d241cde71833cddb73fb07b21&t=1798366979",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250626/05207ae992cb78dc158edb8d0af08d52.mp4?sign=8cf092b05a05d39759bfb5365e28b92b&t=1798397225",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250626/05207ae992cb78dc158edb8d0af08d52.mp4?sign=8cf092b05a05d39759bfb5365e28b92b&t=1798397225",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -1832,10 +2024,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -1856,8 +2052,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/b732dc830332dea822caa4283dc9a1ed.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/b732dc830332dea822caa4283dc9a1ed.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/mkvcnimas/04d542677decd6c4949b84cab400eb2a.mp4?sign=fcfec92302182c807861d6ce7dcf1908&t=1798366996",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/mkvcnimas/04d542677decd6c4949b84cab400eb2a.mp4?sign=fcfec92302182c807861d6ce7dcf1908&t=1798366996",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/mkvcnimas/04d542677decd6c4949b84cab400eb2a.mp4?sign=ac369caf6c988e29b612f968f0301ae2&t=1798397230",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/mkvcnimas/04d542677decd6c4949b84cab400eb2a.mp4?sign=ac369caf6c988e29b612f968f0301ae2&t=1798397230",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -1866,10 +2062,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -1890,8 +2090,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2025/11/03/40f72b1ea3a3c8d5056fe0c152de0032.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2025/11/03/40f72b1ea3a3c8d5056fe0c152de0032.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250601/39b0ee071c6c2c821f20d94f515b1ab4.mp4?sign=c9fd68d861a7376d369ec04d09110d99&t=1798367022",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250601/39b0ee071c6c2c821f20d94f515b1ab4.mp4?sign=c9fd68d861a7376d369ec04d09110d99&t=1798367022",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250601/39b0ee071c6c2c821f20d94f515b1ab4.mp4?sign=971700a45c13098996b8bb52d92668c2&t=1798396031",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250601/39b0ee071c6c2c821f20d94f515b1ab4.mp4?sign=971700a45c13098996b8bb52d92668c2&t=1798396031",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -1900,10 +2100,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -1923,8 +2127,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2023/03/02/00b94f2286161a78d296d38b960e4a78.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2023/03/02/00b94f2286161a78d296d38b960e4a78.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250611/713a75db185c15f6213fd5944833578a.mp4?sign=01cc01b1aae44130813c99716a7e92db&t=1798367038",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250611/713a75db185c15f6213fd5944833578a.mp4?sign=01cc01b1aae44130813c99716a7e92db&t=1798367038",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250611/713a75db185c15f6213fd5944833578a.mp4?sign=36017d060d173b83ec273e09a0936bb3&t=1798395350",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250611/713a75db185c15f6213fd5944833578a.mp4?sign=36017d060d173b83ec273e09a0936bb3&t=1798395350",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -1933,10 +2137,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -1957,8 +2165,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/c413d2d3e0a1c990febe4de10a2267bc.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/c413d2d3e0a1c990febe4de10a2267bc.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250604/03794d10f165b936e7ba5989cd314d2c.mp4?sign=4c9cfa6af13fcacb79ce760e836eeb00&t=1798367055",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250604/03794d10f165b936e7ba5989cd314d2c.mp4?sign=4c9cfa6af13fcacb79ce760e836eeb00&t=1798367055",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250604/03794d10f165b936e7ba5989cd314d2c.mp4?sign=e7c1fdf9b10859e0981e09cca4498fa7&t=1798396029",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/tran-audio/20250604/03794d10f165b936e7ba5989cd314d2c.mp4?sign=e7c1fdf9b10859e0981e09cca4498fa7&t=1798396029",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -1967,10 +2175,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -1990,20 +2202,24 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/11/21/46af30615e6275f9609ca57f4e7b8269.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/11/21/46af30615e6275f9609ca57f4e7b8269.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnw.hakunaymatata.com/resource/4ac62100e16900678c208faf48e31875.mp4?sign=3c53c71e7f9a56aa46cb1e273247bccd&t=1798363587",
-        "downUrl": "https://bcdnw.hakunaymatata.com/resource/4ac62100e16900678c208faf48e31875.mp4?sign=3c53c71e7f9a56aa46cb1e273247bccd&t=1798363587",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/bt/b7ac427fddaf433eeec1d646020342c0.mp4?sign=c9f7db18e99734fba9f13c24e39fd9bd&t=1798395172",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/bt/b7ac427fddaf433eeec1d646020342c0.mp4?sign=c9f7db18e99734fba9f13c24e39fd9bd&t=1798395172",
         "downStatus": "on",
         "status": "active",
         "premium": false,
         "triler": "https://macdn.aoneroom.com/media/vone/2025/09/05/3d2dffc56acb0bd56d0eca488ef05d53-ld.mp4",
         "quality": "HD",
-        "resolution": "720P",
+        "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -2023,8 +2239,8 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/1b54eb89b723f591778d7fb1ad419e5c.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/1b54eb89b723f591778d7fb1ad419e5c.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnxw.hakunaymatata.com/resource/d931c0cac22c5ea612bed631db5cb226.mp4?sign=79388e6a61d98bce5dcfccf8044a5b03&t=1798367089",
-        "downUrl": "https://bcdnxw.hakunaymatata.com/resource/d931c0cac22c5ea612bed631db5cb226.mp4?sign=79388e6a61d98bce5dcfccf8044a5b03&t=1798367089",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/resource/d931c0cac22c5ea612bed631db5cb226.mp4?sign=28d7df83c382cd73b249d85f1abbafda&t=1798397259",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/resource/d931c0cac22c5ea612bed631db5cb226.mp4?sign=28d7df83c382cd73b249d85f1abbafda&t=1798397259",
         "downStatus": "on",
         "status": "active",
         "premium": false,
@@ -2033,10 +2249,14 @@
         "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     },
     {
@@ -2057,19 +2277,19 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/12/15/1ffa92c24f4c68001a9448b226ae5de5.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/12/15/1ffa92c24f4c68001a9448b226ae5de5.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://macdn.aoneroom.com/other/2026/10/10/80da52722ee7de7a4303290af6783424.mp4",
-        "downUrl": "https://macdn.aoneroom.com/other/2026/10/10/80da52722ee7de7a4303290af6783424.mp4",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/bt/4a45415e58bdc92e5bbc4a044fef6766.mp4?sign=81507a893c3fcaff57fb5b2973ae46b6&t=1798395594",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/bt/4a45415e58bdc92e5bbc4a044fef6766.mp4?sign=81507a893c3fcaff57fb5b2973ae46b6&t=1798395594",
         "downStatus": "on",
         "status": "active",
         "premium": false,
         "triler": "https://macdn.aoneroom.com/media/vone/2026/09/23/a6d2b2461f0ded5612d64f8575742aad-ld.mp4",
         "quality": "HD",
-        "resolution": "HD",
+        "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "referer": "https://movieboxwatch.com/",
-            "origin": "https://movieboxwatch.com",
-            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
             "cookie": "",
             "sec-ch-ua-platform": "Windows",
             "sec-fetch-dest": "empty",
@@ -2095,20 +2315,24 @@
         "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/12/01/77e126715dbefb9d6f9475047b706fb1.jpg",
         "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/12/01/77e126715dbefb9d6f9475047b706fb1.jpg",
         "sliderStatus": "on",
-        "streamUrl": "https://bcdnw.hakunaymatata.com/resource/c4e3812c9d0764f25c7686b32a109b8b.mp4?sign=6b5e81e682ea019181f0fda2605a64da&t=1798365910",
-        "downUrl": "https://bcdnw.hakunaymatata.com/resource/c4e3812c9d0764f25c7686b32a109b8b.mp4?sign=6b5e81e682ea019181f0fda2605a64da&t=1798365910",
+        "streamUrl": "https://bcdnxw.hakunaymatata.com/vegamovies/3d5dee0516693ff306750ea747d1ca0d.mp4?sign=079949fb32f43044b1afca5fecdc637b&t=1798394322",
+        "downUrl": "https://bcdnxw.hakunaymatata.com/vegamovies/3d5dee0516693ff306750ea747d1ca0d.mp4?sign=079949fb32f43044b1afca5fecdc637b&t=1798394322",
         "downStatus": "on",
         "status": "active",
         "premium": false,
         "triler": "https://macdn.aoneroom.com/media/vone/2026/06/27/d16cde625f7cfbc391cbf935d0dcd943-ld.mp4",
         "quality": "HD",
-        "resolution": "720P",
+        "resolution": "480P",
         "streamType": "mp4",
         "headers": {
-            "Referer": "https://movieboxwatch.com/",
-            "Origin": "https://movieboxwatch.com",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
-            "cookie": ""
+            "referer": "https://mzfi.me/",
+            "origin": "https://mzfi.me",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
         }
     }
 ]
