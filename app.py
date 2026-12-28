@@ -3,7 +3,7 @@ import json
 import time
 import re
 import os
-from urllib.parse import unquote
+from urllib.parse import unquote, urlencode
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
@@ -229,7 +229,7 @@ def request_ranking_api(ranking_id, page):
 
 
 # =========================================================
-# NEW TOLLYBOX PLAY API
+# DASH REDIRECT URL BUILDER
 # =========================================================
 
 def fetch_movie_stream_exact(
@@ -241,6 +241,11 @@ def fetch_movie_stream_exact(
     detail_path,
     known_trailer=""
 ):
+    """
+    Build the DASH redirect URL directly.
+    No request is made to /api/play and no stream URL is fetched here.
+    The redirect endpoint is stored as both streamUrl and downUrl.
+    """
 
     if not detail_path:
         detail_path = (
@@ -251,15 +256,17 @@ def fetch_movie_stream_exact(
 
     params = {
         'id': str(movie_id),
-        'detailPath': detail_path,
-        'se': se,
-        'ep': ep,
-        'format': ''
+        'detailPath': str(detail_path),
+        'se': str(se),
+        'ep': str(ep)
     }
 
-    api_headers = {
-        'Accept': 'application/json',
-        'Accept-Language': 'en-US,en;q=0.9',
+    redirect_url = (
+        f"{CONFIG['play_api_domain']}/api/dash/redirect?"
+        f"{urlencode(params)}"
+    )
+
+    stream_headers = {
         'Referer': f"{CONFIG['base_domain']}/",
         'Origin': CONFIG['base_domain'],
         'User-Agent': (
@@ -269,200 +276,16 @@ def fetch_movie_stream_exact(
         )
     }
 
-    try:
-        response = session.get(
-            CONFIG['play_api'],
-            params=params,
-            headers=api_headers,
-            timeout=30
-        )
+    print("[Redirect URL]", end="", flush=True)
 
-        if response.status_code != 200:
-            print(
-                f"[Play API HTTP {response.status_code}] "
-                f"{response.text[:150]}"
-            )
-            return None
-
-        data = response.json()
-
-        if not isinstance(data, dict):
-            print("[Invalid Play API response]")
-            return None
-
-        if data.get('isDecoy') is True:
-            print("[Decoy result - skipped]")
-            return None
-
-        qualities = data.get('allQualities') or []
-
-        if not isinstance(qualities, list):
-            qualities = []
-
-        def valid_stream_url(url):
-            if not isinstance(url, str) or not url:
-                return False
-
-            if not url.startswith('https://'):
-                return False
-
-            if is_trailer_url(url, known_trailer):
-                return False
-
-            return True
-
-        def get_resolution_number(resolution):
-            match = re.search(r'(\d+)', str(resolution or ''))
-
-            if match:
-                return int(match.group(1))
-
-            return 0
-
-        def is_playable(item):
-            cdn_check = item.get('cdnCheck') or {}
-
-            return (
-                isinstance(cdn_check, dict)
-                and cdn_check.get('playable') is True
-            )
-
-        # -------------------------------------------------
-        # FIND ALL PLAYABLE MP4
-        # -------------------------------------------------
-
-        mp4_list = []
-
-        for item in qualities:
-
-            if not isinstance(item, dict):
-                continue
-
-            if str(item.get('streamType', '')).lower() != 'mp4':
-                continue
-
-            if item.get('vipLocked') is True:
-                continue
-
-            url = item.get('url', '')
-
-            if not valid_stream_url(url):
-                continue
-
-            if not is_playable(item):
-                continue
-
-            resolution_number = get_resolution_number(
-                item.get('resolution')
-            )
-
-            mp4_list.append((resolution_number, item))
-
-        # -------------------------------------------------
-        # SELECT HIGHEST QUALITY MP4
-        # -------------------------------------------------
-
-        if mp4_list:
-
-            mp4_list.sort(
-                key=lambda x: x[0],
-                reverse=True
-            )
-
-            best = mp4_list[0][1]
-
-            stream_headers = dict(
-                data.get('headers') or {}
-            )
-
-            cookie_value = best.get('cookie', '')
-
-            print(
-                f"[MP4 {best.get('resolution', 'HD')}]",
-                end="",
-                flush=True
-            )
-
-            return {
-                'url': best['url'],
-                'quality': best.get('resolution', 'HD'),
-                'streamType': 'mp4',
-                'signCookie': cookie_value,
-                'headers': stream_headers,
-                'trailer': extract_trailer_url(data.get('trailer'))
-            }
-
-        # -------------------------------------------------
-        # FALLBACK TO PLAYABLE DASH
-        # -------------------------------------------------
-
-        dash_list = []
-
-        for item in qualities:
-
-            if not isinstance(item, dict):
-                continue
-
-            if str(item.get('streamType', '')).lower() != 'dash':
-                continue
-
-            if item.get('vipLocked') is True:
-                continue
-
-            url = item.get('url', '')
-
-            if not valid_stream_url(url):
-                continue
-
-            if not is_playable(item):
-                continue
-
-            resolution_number = get_resolution_number(
-                item.get('resolution')
-            )
-
-            dash_list.append((resolution_number, item))
-
-        if dash_list:
-
-            dash_list.sort(
-                key=lambda x: x[0],
-                reverse=True
-            )
-
-            best = dash_list[0][1]
-
-            stream_headers = dict(
-                data.get('headers') or {}
-            )
-
-            auth_name = best.get('signHeaderKey', '')
-            auth_value = best.get('cookie', '')
-
-            if auth_name and auth_value:
-                stream_headers[auth_name] = auth_value
-
-            print(
-                f"[DASH {best.get('resolution', 'HD')}]",
-                end="",
-                flush=True
-            )
-
-            return {
-                'url': best['url'],
-                'quality': best.get('resolution', 'HD'),
-                'streamType': 'dash',
-                'signCookie': auth_value,
-                'headers': stream_headers,
-                'trailer': extract_trailer_url(data.get('trailer'))
-            }
-
-        print("[No playable MP4/DASH]", end="", flush=True)
-        return None
-
-    except Exception as e:
-        print(f"[Play API Exception: {e}]", end="", flush=True)
-        return None
+    return {
+        'url': redirect_url,
+        'quality': 'HD',
+        'streamType': 'dash',
+        'signCookie': '',
+        'headers': stream_headers,
+        'trailer': known_trailer
+    }
 
 
 # =========================================================
@@ -891,7 +714,7 @@ def scrape_ranking_list(item_config):
                 flush=True
             )
 
-            # NEW PLAY API
+            # BUILD DASH REDIRECT URL
             stream_info = fetch_movie_stream_exact(
                 mid,
                 title,
