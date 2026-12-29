@@ -1821,5 +1821,43 @@
             "sec-fetch-mode": "cors",
             "sec-fetch-site": "cross-site"
         }
+    },
+    {
+        "id": "6351841966187606496",
+        "title": "Ebenezer (2026)",
+        "director": "Unknown",
+        "releaseDate": "2026-11-13",
+        "category": "Fantastic Adventure Journey",
+        "genre": [
+            "Adventure",
+            "Comedy",
+            "Drama"
+        ],
+        "language": "Hindi",
+        "imdbRating": "7.2",
+        "imdbVotes": 27386,
+        "storyline": "A thrilling ghost story set in Dickens' London, following one man's supernatural journey to face his past, present and future as he fights for a second chance at redemption.",
+        "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/12/24/a777b356d0bee8aa5c4068e50996bf26.jpg",
+        "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/12/24/a777b356d0bee8aa5c4068e50996bf26.jpg",
+        "sliderStatus": "on",
+        "streamUrl": "https://api.tollyboxbd.fun/api/dash/redirect?id=6351841966187606496&detailPath=ebenezer-hindi-IM71oOdvdz7&se=0&ep=0",
+        "downUrl": "https://api.tollyboxbd.fun/api/dash/redirect?id=6351841966187606496&detailPath=ebenezer-hindi-IM71oOdvdz7&se=0&ep=0",
+        "downStatus": "on",
+        "status": "active",
+        "premium": false,
+        "triler": "https://macdn.aoneroom.com/media/vone/2026/11/13/923d802ae4f0e61d6880a85446ee7140-ld.mp4",
+        "quality": "HD",
+        "resolution": "HD",
+        "streamType": "dash",
+        "headers": {
+            "referer": "https://movieboxwatch.com/",
+            "origin": "https://movieboxwatch.com",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
+        }
     }
 ]

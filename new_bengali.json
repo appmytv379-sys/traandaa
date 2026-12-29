@@ -2208,5 +2208,116 @@
             "sec-fetch-mode": "cors",
             "sec-fetch-site": "cross-site"
         }
+    },
+    {
+        "id": "6662786044955971856",
+        "title": "Christopher (2023)",
+        "director": "Unknown",
+        "releaseDate": "2023-02-09",
+        "category": "New Bengali",
+        "genre": [
+            "Action",
+            "Crime",
+            "Drama"
+        ],
+        "language": "Bengali",
+        "imdbRating": "6.8",
+        "imdbVotes": 3214,
+        "storyline": "A maverick cop is forced to work outside the limits of law, when the system fails.The story weaves across the past and present while revealing the motives that shape his actions.",
+        "posterUrl": "https://pbcdnw.aoneroom.com/image/2024/07/03/97a6e911c380f94a9c10ee4501a11f65.jpg",
+        "sliderUrl": "https://pbcdnw.aoneroom.com/image/2024/07/03/97a6e911c380f94a9c10ee4501a11f65.jpg",
+        "sliderStatus": "on",
+        "streamUrl": "https://api.tollyboxbd.fun/api/dash/redirect?id=6662786044955971856&detailPath=christopher-bengali-qzz4RG6DbW7&se=0&ep=0",
+        "downUrl": "https://api.tollyboxbd.fun/api/dash/redirect?id=6662786044955971856&detailPath=christopher-bengali-qzz4RG6DbW7&se=0&ep=0",
+        "downStatus": "on",
+        "status": "active",
+        "premium": false,
+        "triler": "https://macdn.aoneroom.com/media/vone/2023/05/12/4f85b46d3fc3ef1ee61aefee9f12c177-sd.mp4",
+        "quality": "HD",
+        "resolution": "HD",
+        "streamType": "dash",
+        "headers": {
+            "referer": "https://movieboxwatch.com/",
+            "origin": "https://movieboxwatch.com",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
+        }
+    },
+    {
+        "id": "8105557602442035216",
+        "title": "Babli (2024)",
+        "director": "Unknown",
+        "releaseDate": "2024-08-15",
+        "category": "New Bengali",
+        "genre": [
+            "Comedy",
+            "Romance"
+        ],
+        "language": "Bengali",
+        "imdbRating": "6.6",
+        "imdbVotes": 575,
+        "storyline": "Abhirup and Babli meet, and Babli falls for Abhirup. She later discovers Abhirup loves Jhuma, her friend, who is talented and beautiful. The story explores their emotional conflicts and struggles with these intertwined relationships.",
+        "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/525e40f17a601911231acb0b0379ebc8.jpg",
+        "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/525e40f17a601911231acb0b0379ebc8.jpg",
+        "sliderStatus": "on",
+        "streamUrl": "https://api.tollyboxbd.fun/api/dash/redirect?id=8105557602442035216&detailPath=babli-bengali-MOTlx2txLE9&se=0&ep=0",
+        "downUrl": "https://api.tollyboxbd.fun/api/dash/redirect?id=8105557602442035216&detailPath=babli-bengali-MOTlx2txLE9&se=0&ep=0",
+        "downStatus": "on",
+        "status": "active",
+        "premium": false,
+        "triler": "https://macdn.aoneroom.com/media/vone/2024/09/30/9f38326542d89a76553aa2b87ca40638-sd.mp4",
+        "quality": "HD",
+        "resolution": "HD",
+        "streamType": "dash",
+        "headers": {
+            "referer": "https://movieboxwatch.com/",
+            "origin": "https://movieboxwatch.com",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
+        }
+    },
+    {
+        "id": "1206266078071083824",
+        "title": "Lalibazar (2026)",
+        "director": "Unknown",
+        "releaseDate": "2026-05-08",
+        "category": "New Bengali",
+        "genre": [
+            "Drama"
+        ],
+        "language": "Bengali",
+        "imdbRating": "7.6",
+        "imdbVotes": 15,
+        "storyline": "A woman clutching a child she intends to offer as a tribute to the powerful Kaji, explores a world of high-stakes exploitation where innocence is the only currency strong enough to buy the favor of the elite.",
+        "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/05/17/675fbd6c3ce21ce424fee8421ff296b8.jpg",
+        "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/05/17/675fbd6c3ce21ce424fee8421ff296b8.jpg",
+        "sliderStatus": "on",
+        "streamUrl": "https://api.tollyboxbd.fun/api/dash/redirect?id=1206266078071083824&detailPath=lalibazar-bengali-233rUK6I6r1&se=0&ep=0",
+        "downUrl": "https://api.tollyboxbd.fun/api/dash/redirect?id=1206266078071083824&detailPath=lalibazar-bengali-233rUK6I6r1&se=0&ep=0",
+        "downStatus": "on",
+        "status": "active",
+        "premium": false,
+        "triler": "https://macdn.aoneroom.com/media/vone/2026/05/17/134c9de9546b96935491ae6a33eb6e8c-ld.mp4",
+        "quality": "HD",
+        "resolution": "HD",
+        "streamType": "dash",
+        "headers": {
+            "referer": "https://movieboxwatch.com/",
+            "origin": "https://movieboxwatch.com",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
+        }
     }
 ]

@@ -1020,5 +1020,42 @@
             "sec-fetch-mode": "cors",
             "sec-fetch-site": "cross-site"
         }
+    },
+    {
+        "id": "7430109165299064056",
+        "title": "Ghost Soldier (2026)",
+        "director": "Unknown",
+        "releaseDate": "2026-11-11",
+        "category": "Super Hero",
+        "genre": [
+            "Action",
+            "Thriller"
+        ],
+        "language": "Hindi",
+        "imdbRating": "6.8",
+        "imdbVotes": 485,
+        "storyline": "A weapon systems engineer and former Green Beret protects his Wyoming neighbors against a ruthless corporation threatening their rural community.",
+        "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/11/13/c343f70ee727184f2d22b42d23f9d5cc.jpg",
+        "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/11/13/c343f70ee727184f2d22b42d23f9d5cc.jpg",
+        "sliderStatus": "on",
+        "streamUrl": "https://api.tollyboxbd.fun/api/dash/redirect?id=7430109165299064056&detailPath=ghost-soldier-hindi-gaR5BwGYRQ8&se=0&ep=0",
+        "downUrl": "https://api.tollyboxbd.fun/api/dash/redirect?id=7430109165299064056&detailPath=ghost-soldier-hindi-gaR5BwGYRQ8&se=0&ep=0",
+        "downStatus": "on",
+        "status": "active",
+        "premium": false,
+        "triler": "https://macdn.aoneroom.com/media/vone/2026/08/20/a98bf8e50b4231d2e8a6f5c29f5fb989-ld.mp4",
+        "quality": "HD",
+        "resolution": "HD",
+        "streamType": "dash",
+        "headers": {
+            "referer": "https://movieboxwatch.com/",
+            "origin": "https://movieboxwatch.com",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
+        }
     }
 ]
