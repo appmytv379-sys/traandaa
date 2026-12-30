@@ -2319,5 +2319,42 @@
             "sec-fetch-mode": "cors",
             "sec-fetch-site": "cross-site"
         }
+    },
+    {
+        "id": "4704296076264853776",
+        "title": "Vivegam (2017)",
+        "director": "Unknown",
+        "releaseDate": "2017-08-25",
+        "category": "New Bengali",
+        "genre": [
+            "Action",
+            "Thriller"
+        ],
+        "language": "Bengali",
+        "imdbRating": "6.1",
+        "imdbVotes": 17775,
+        "storyline": "An Interpol agent betrayed by his friends sets out to take revenge against the friends who work for a secret agency.",
+        "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/01/27/915df4662f877d0feea5339a5a599c8f.jpg",
+        "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/01/27/915df4662f877d0feea5339a5a599c8f.jpg",
+        "sliderStatus": "on",
+        "streamUrl": "https://api.tollyboxbd.fun/api/dash/redirect?id=4704296076264853776&detailPath=vivegam-bengali-Gh6Mpv0JvB5&se=0&ep=0",
+        "downUrl": "https://api.tollyboxbd.fun/api/dash/redirect?id=4704296076264853776&detailPath=vivegam-bengali-Gh6Mpv0JvB5&se=0&ep=0",
+        "downStatus": "on",
+        "status": "active",
+        "premium": false,
+        "triler": "https://macdn.aoneroom.com/media/vone/2023/07/14/cf69cc94b7e4ae52db0da0932b05a973-sd.mp4",
+        "quality": "HD",
+        "resolution": "HD",
+        "streamType": "dash",
+        "headers": {
+            "referer": "https://movieboxwatch.com/",
+            "origin": "https://movieboxwatch.com",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
+        }
     }
 ]
