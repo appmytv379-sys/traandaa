@@ -2356,5 +2356,78 @@
             "sec-fetch-mode": "cors",
             "sec-fetch-site": "cross-site"
         }
+    },
+    {
+        "id": "2229251971431685368",
+        "title": "Garudan (2023)",
+        "director": "Unknown",
+        "releaseDate": "2023-11-03",
+        "category": "New Bengali",
+        "genre": [
+            "Crime",
+            "Thriller"
+        ],
+        "language": "Bengali",
+        "imdbRating": "7.3",
+        "imdbVotes": 3080,
+        "storyline": "Harish Madhav, a straightforward cop, and Nishanth, a college professor, get entangled in a crime and one has to fight for his integrity and other has to fight for justice.",
+        "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/a62fbac52f526f5573dfbb59d19a5c84.jpg",
+        "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/01/26/a62fbac52f526f5573dfbb59d19a5c84.jpg",
+        "sliderStatus": "on",
+        "streamUrl": "https://api.tollyboxbd.fun/api/dash/redirect?id=2229251971431685368&detailPath=garudan-bengali-sqy725RZFE2&se=0&ep=0",
+        "downUrl": "https://api.tollyboxbd.fun/api/dash/redirect?id=2229251971431685368&detailPath=garudan-bengali-sqy725RZFE2&se=0&ep=0",
+        "downStatus": "on",
+        "status": "active",
+        "premium": false,
+        "triler": "https://macdn.aoneroom.com/media/vone/2024/05/27/35bb6ba741c4a38668aece80f788216e-sd.mp4",
+        "quality": "HD",
+        "resolution": "HD",
+        "streamType": "dash",
+        "headers": {
+            "referer": "https://movieboxwatch.com/",
+            "origin": "https://movieboxwatch.com",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
+        }
+    },
+    {
+        "id": "5303750365484050104",
+        "title": "Kalo Bou (2024)",
+        "director": "Unknown",
+        "releaseDate": "2024-01-11",
+        "category": "New Bengali",
+        "genre": [
+            "Drama"
+        ],
+        "language": "Bengali",
+        "imdbRating": "6.6",
+        "imdbVotes": 0,
+        "storyline": "Kalo Bou",
+        "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/12/30/46dfc3854983cd07d930d6bcf3a503ca.jpg",
+        "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/12/30/46dfc3854983cd07d930d6bcf3a503ca.jpg",
+        "sliderStatus": "on",
+        "streamUrl": "https://api.tollyboxbd.fun/api/dash/redirect?id=5303750365484050104&detailPath=kalo-bou-bengali-m5xLKqreNj6&se=0&ep=0",
+        "downUrl": "https://api.tollyboxbd.fun/api/dash/redirect?id=5303750365484050104&detailPath=kalo-bou-bengali-m5xLKqreNj6&se=0&ep=0",
+        "downStatus": "on",
+        "status": "active",
+        "premium": false,
+        "triler": "https://macdn.aoneroom.com/media/vone/2026/12/30/380ef514a2192ed9c7ae90f4a5105418-ld.mp4",
+        "quality": "HD",
+        "resolution": "HD",
+        "streamType": "dash",
+        "headers": {
+            "referer": "https://movieboxwatch.com/",
+            "origin": "https://movieboxwatch.com",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.8219.4 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
+        }
     }
 ]
